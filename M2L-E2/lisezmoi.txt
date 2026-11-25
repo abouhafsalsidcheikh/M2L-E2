@@ -1,0 +1,10 @@
+Projet M2L - 2e étage
+
+Fichier d'entrée du site : index.html
+
+Qui a fait quoi (à compléter avec les noms et à mettre à jour)
+- [mon nom]     : volley.html
+- [camarade 1]  : à préciser (escrime.html ou badminton.html)
+- [camarade 2]  : à préciser (escrime.html ou badminton.html)
+- index.html    : répartition à décider
+- css/style.css : responsable à décider
