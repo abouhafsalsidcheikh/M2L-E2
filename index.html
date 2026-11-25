@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<!--
+    =====================================================================
+    Projet     : PPE1 - Mission WEB-M2L 2026
+    Page       : badminton.html - Site de la Ligue de Badminton (ligue n°02)
+    Auteur     : [Votre prénom NOM]
+    Classe     : 1SIO - Groupe 1
+    Version    : 1.0 - 25/11/2026
+    Description: Présentation de la Ligue de Badminton de la Maison des
+                 Ligues (M2L), bureau A210, étage 2 (plot 2).
+                 Navigation par ancres : chaque rubrique est accessible
+                 depuis le sommaire et propose un lien de retour.
+    Feuille de style : css/style.css (feuille commune au site)
+    =====================================================================
+-->
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ligue de Badminton de la Maison des Ligues : historique, règles, entraîneurs, catégories, entraînements et calendrier des matchs.">
+    <meta name="author" content="[Votre prénom NOM]">
+    <title>Ligue de Badminton - Maison des Ligues</title>
+    <!-- Feuille de style commune à toutes les pages du site -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="haut">
+
+    <!-- ===================== EN-TÊTE ===================== -->
+    <header class="entete">
+        <div class="entete-contenu">
+            <img src="images/logo-badminton.svg" alt="Logo de la Ligue de Badminton de la M2L" class="logo">
+            <div>
+                <p class="surtitre">Maison des Ligues &middot; Ligue n°02</p>
+                <h1>Ligue de Badminton</h1>
+                <p class="slogan">Vitesse, précision et esprit d'équipe depuis le bureau A210</p>
+            </div>
+        </div>
+        <!-- Lien vers la page d'accueil du site M2L -->
+        <a href="index.html" class="lien-accueil">&larr; Accueil de la Maison des Ligues</a>
+    </header>
+
+    <!-- ===================== SOMMAIRE (liste des rubriques) ===================== -->
+    <!-- Barre collante : reste visible en haut de l'écran pendant le défilement -->
+    <nav class="sommaire" id="sommaire" aria-label="Sommaire de la page">
+        <h2 class="sommaire-titre">Sommaire</h2>
+        <ul>
+            <li><a href="#historique">Historique du sport</a></li>
+            <li><a href="#regles">Règles du sport</a></li>
+            <li><a href="#entraineurs">Les entraîneurs</a></li>
+            <li><a href="#categories">Les catégories</a></li>
+            <li><a href="#lieu">Lieu d'entraînement</a></li>
+            <li><a href="#jours">Jours d'entraînement</a></li>
+            <li><a href="#calendrier">Calendrier des matchs</a></li>
+            <li><a href="#videos">Vidéos</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="contenu">
+
+        <!-- ===================== HISTORIQUE ===================== -->
+        <section id="historique" class="rubrique">
+            <h2>Historique du sport</h2>
+            <p>
+                Le badminton descend des jeux de volant pratiqués depuis l'Antiquité en Asie et en Europe.
+                Sa forme moderne naît en <strong>Inde</strong> au XIX<sup>e</sup> siècle, où les officiers
+                britanniques jouent au <em>« poona »</em>. Ils rapportent ce jeu en Angleterre, où il est
+                présenté vers <strong>1873</strong> à <strong>Badminton House</strong>, la propriété du duc
+                de Beaufort : le sport en garde le nom.
+            </p>
+            <ul class="frise">
+                <li><span class="date">1893</span> Création de la Badminton Association en Angleterre et premières règles officielles.</li>
+                <li><span class="date">1934</span> Fondation de la Fédération internationale (aujourd'hui <abbr title="Badminton World Federation">BWF</abbr>).</li>
+                <li><span class="date">1979</span> Création de la Fédération française de badminton (<abbr title="Fédération Française de Badminton">FFBaD</abbr>).</li>
+                <li><span class="date">1992</span> Le badminton devient sport olympique aux Jeux de Barcelone.</li>
+                <li><span class="date">2006</span> Adoption du système de score actuel en 21 points.</li>
+            </ul>
+            <p>
+                Aujourd'hui, le badminton est l'un des sports de raquette les plus pratiqués au monde,
+                particulièrement en Asie, et compte de nombreux licenciés en France, notamment chez les jeunes.
+            </p>
+            <a href="#sommaire" class="retour">&uarr; Retour au sommaire</a>
+        </section>
+
+        <!-- ===================== RÈGLES ===================== -->
+        <section id="regles" class="rubrique">
+            <h2>Règles du sport</h2>
+            <div class="grille-2">
+                <div class="carte">
+                    <h3>Le match</h3>
+                    <ul>
+                        <li>Un match se joue en <strong>2 sets gagnants</strong> de <strong>21 points</strong>.</li>
+                        <li>Chaque échange rapporte un point, quel que soit le serveur.</li>
+                        <li>À 20-20, il faut <strong>2 points d'écart</strong> ; à 29-29, le premier à 30 gagne.</li>
+                        <li>Pause d'une minute à 11 points, deux minutes entre les sets.</li>
+                    </ul>
+                </div>
+                <div class="carte">
+                    <h3>Le service</h3>
+                    <ul>
+                        <li>Le service se fait en diagonale, vers le carré de service opposé.</li>
+                        <li>Le volant doit être frappé sous <strong>1,15 m</strong> de hauteur.</li>
+                        <li>Score pair : service à droite ; score impair : service à gauche.</li>
+                        <li>Les pieds restent immobiles et au sol pendant le service.</li>
+                    </ul>
+                </div>
+                <div class="carte">
+                    <h3>Le terrain</h3>
+                    <ul>
+                        <li>Dimensions : <strong>13,40 m &times; 6,10 m</strong> en double (5,18 m de large en simple).</li>
+                        <li>Hauteur du filet : <strong>1,524 m</strong> au centre.</li>
+                        <li>Un volant qui touche une ligne est « bon ».</li>
+                    </ul>
+                </div>
+                <div class="carte">
+                    <h3>Les disciplines</h3>
+                    <ul>
+                        <li>Simple hommes et simple dames.</li>
+                        <li>Double hommes et double dames.</li>
+                        <li>Double mixte.</li>
+                    </ul>
+                </div>
+            </div>
+            <a href="#sommaire" class="retour">&uarr; Retour au sommaire</a>
+        </section>
+
+        <!-- ===================== ENTRAÎNEURS ===================== -->
+        <!-- Données fictives créées pour le projet -->
+        <section id="entraineurs" class="rubrique">
+            <h2>Les entraîneurs</h2>
+            <div class="grille-3">
+                <article class="carte entraineur">
+                    <h3>Sophie Lambert</h3>
+                    <p class="role">Entraîneuse principale</p>
+                    <p>Diplômée d'État (DEJEPS), ancienne joueuse classée nationale. Responsable des groupes compétition.</p>
+                </article>
+                <article class="carte entraineur">
+                    <h3>Karim Benali</h3>
+                    <p class="role">Entraîneur jeunes</p>
+                    <p>Titulaire du DIJ (diplôme d'initiateur jeunes). Encadre l'école de badminton, du Minibad aux Minimes.</p>
+                </article>
+                <article class="carte entraineur">
+                    <h3>Thomas Nguyen</h3>
+                    <p class="role">Entraîneur adultes loisirs</p>
+                    <p>Animateur bénévole diplômé (DAB). Accueille les adultes débutants et les vétérans.</p>
+                </article>
+            </div>
+            <a href="#sommaire" class="retour">&uarr; Retour au sommaire</a>
+        </section>
+
+        <!-- ===================== CATÉGORIES ===================== -->
+        <section id="categories" class="rubrique">
+            <h2>Les catégories</h2>
+            <p>Les catégories d'âge suivent celles de la Fédération française de badminton :</p>
+            <table class="tableau">
+                <caption>Catégories d'âge de la saison 2026-2027</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Catégorie</th>
+                        <th scope="col">Âge</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Minibad</td><td>Moins de 9 ans</td></tr>
+                    <tr><td>Poussins</td><td>9 - 10 ans</td></tr>
+                    <tr><td>Benjamins</td><td>11 - 12 ans</td></tr>
+                    <tr><td>Minimes</td><td>13 - 14 ans</td></tr>
+                    <tr><td>Cadets</td><td>15 - 16 ans</td></tr>
+                    <tr><td>Juniors</td><td>17 - 18 ans</td></tr>
+                    <tr><td>Seniors</td><td>19 - 34 ans</td></tr>
+                    <tr><td>Vétérans</td><td>35 ans et plus</td></tr>
+                </tbody>
+            </table>
+            <a href="#sommaire" class="retour">&uarr; Retour au sommaire</a>
+        </section>
+
+        <!-- ===================== LIEU D'ENTRAÎNEMENT ===================== -->
+        <section id="lieu" class="rubrique">
+            <h2>Lieu d'entraînement</h2>
+            <div class="grille-2">
+                <div class="carte">
+                    <h3>Gymnase de la Maison des Ligues</h3>
+                    <p>7 terrains de badminton, vestiaires et prêt de raquettes pour les débutants.</p>
+                    <p>Accès par l'entrée principale du bâtiment A.</p>
+                </div>
+                <div class="carte">
+                    <h3>Bureau de la ligue</h3>
+                    <p><strong>Bureau A210</strong> - Étage 2 (plot 2), bâtiment A</p>
+                    <p>Accueil du public du lundi au vendredi, de 9 h à 12 h et de 14 h à 17 h.</p>
+                </div>
+            </div>
+            <a href="#sommaire" class="retour">&uarr; Retour au sommaire</a>
+        </section>
+
+        <!-- ===================== JOURS D'ENTRAÎNEMENT ===================== -->
+        <section id="jours" class="rubrique">
+            <h2>Jours d'entraînement</h2>
+            <table class="tableau">
+                <caption>Créneaux hebdomadaires</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Jour</th>
+                        <th scope="col">Horaire</th>
+                        <th scope="col">Groupe</th>
+                        <th scope="col">Entraîneur</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Lundi</td><td>18 h 00 - 20 h 00</td><td>Compétition seniors</td><td>Sophie Lambert</td></tr>
+                    <tr><td>Mercredi</td><td>14 h 00 - 15 h 30</td><td>Minibad et Poussins</td><td>Karim Benali</td></tr>
+                    <tr><td>Mercredi</td><td>15 h 30 - 17 h 30</td><td>Benjamins et Minimes</td><td>Karim Benali</td></tr>
+                    <tr><td>Jeudi</td><td>19 h 00 - 21 h 30</td><td>Adultes loisirs</td><td>Thomas Nguyen</td></tr>
+                    <tr><td>Samedi</td><td>10 h 00 - 12 h 00</td><td>Cadets et Juniors</td><td>Sophie Lambert</td></tr>
+                </tbody>
+            </table>
+            <a href="#sommaire" class="retour">&uarr; Retour au sommaire</a>
+        </section>
+
+        <!-- ===================== CALENDRIER DES MATCHS ===================== -->
+        <!-- Calendrier fictif créé pour le projet -->
+        <section id="calendrier" class="rubrique">
+            <h2>Calendrier des matchs</h2>
+            <table class="tableau">
+                <caption>Rencontres interclubs - saison 2026-2027</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Date</th>
+                        <th scope="col">Rencontre</th>
+                        <th scope="col">Lieu</th>
+                        <th scope="col">Heure</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>12/12/2026</td><td>Ligue M2L - BC Nancy</td><td>Domicile</td><td>14 h 00</td></tr>
+                    <tr><td>16/01/2027</td><td>BC Metz - Ligue M2L</td><td>Extérieur</td><td>15 h 00</td></tr>
+                    <tr><td>06/02/2027</td><td>Ligue M2L - Volant d'Épinal</td><td>Domicile</td><td>14 h 00</td></tr>
+                    <tr><td>13/03/2027</td><td>Badminton Club Verdun - Ligue M2L</td><td>Extérieur</td><td>14 h 30</td></tr>
+                    <tr><td>10/04/2027</td><td>Ligue M2L - Thionville Bad</td><td>Domicile</td><td>14 h 00</td></tr>
+                    <tr><td>22/05/2027</td><td>Finale régionale interclubs</td><td>À déterminer</td><td>10 h 00</td></tr>
+                </tbody>
+            </table>
+            <a href="#sommaire" class="retour">&uarr; Retour au sommaire</a>
+        </section>
+
+        <!-- ===================== VIDÉOS ===================== -->
+        <!-- Liens externes ouverts dans un nouvel onglet -->
+        <section id="videos" class="rubrique">
+            <h2>Vidéos</h2>
+            <p>Pour découvrir le badminton en images :</p>
+            <ul class="liste-liens">
+                <li><a href="https://www.youtube.com/results?search_query=badminton+meilleurs+%C3%A9changes" target="_blank" rel="noopener">Les plus beaux échanges de badminton</a></li>
+                <li><a href="https://www.youtube.com/results?search_query=r%C3%A8gles+du+badminton+expliqu%C3%A9es" target="_blank" rel="noopener">Les règles du badminton expliquées</a></li>
+                <li><a href="https://www.youtube.com/results?search_query=badminton+jeux+olympiques+finale" target="_blank" rel="noopener">Finales olympiques de badminton</a></li>
+                <li><a href="https://bwfbadminton.com/" target="_blank" rel="noopener">Site officiel de la Badminton World Federation</a></li>
+                <li><a href="https://www.ffbad.org/" target="_blank" rel="noopener">Site de la Fédération française de badminton</a></li>
+            </ul>
+            <a href="#sommaire" class="retour">&uarr; Retour au sommaire</a>
+        </section>
+
+        <!-- ===================== CONTACT ===================== -->
+        <section id="contact" class="rubrique">
+            <h2>Contact</h2>
+            <p>Pour toute question sur les inscriptions, les entraînements ou les compétitions :</p>
+            <p class="contact-mail">
+                <a href="mailto:ligue.badminton@m2l.fr">ligue.badminton@m2l.fr</a>
+            </p>
+            <p>Ou rendez-nous visite au <strong>bureau A210</strong>, 2<sup>e</sup> étage de la Maison des Ligues.</p>
+            <a href="#sommaire" class="retour">&uarr; Retour au sommaire</a>
+        </section>
+
+    </main>
+
+    <!-- Bouton flottant de retour en haut de page -->
+    <a href="#haut" class="bouton-haut" aria-label="Retour en haut de la page" title="Haut de page">&uarr;</a>
+
+    <!-- ===================== PIED DE PAGE ===================== -->
+    <footer class="pied">
+        <p>&copy; 2026 Maison des Ligues - Ligue de Badminton (ligue n°02)</p>
+        <p><a href="#haut">Haut de page</a> &middot; <a href="index.html">Accueil M2L</a></p>
+    </footer>
+
+</body>
+</html>
