@@ -31,6 +31,7 @@ M2L-E2/
 ├── index.html              page d'accueil (fichier d'entrée)
 ├── volley.html             page de la Ligue de Volley
 ├── badminton.html          page de la Ligue de Badminton
+├── qui_a_fait_quoi.txt     qui a fait quoi et fichier d'entrée (consignes de dépôt)
 ├── css/
 │   └── main.css            feuille de style unique, commune à tout le site
 └── images/
@@ -60,4 +61,4 @@ Pour que toutes les pages se ressemblent :
 
 ## À savoir
 
-Ce site est un projet scolaire. Les entraîneurs, les adresses, les horaires, les matchs et les adresses e-mail des ligues sont **fictifs**.
+Ce site est un projet scolaire. Les entraîneurs, les horaires, les matchs et les adresses e-mail des ligues sont **fictifs**. L'adresse du lieu d'entraînement du volley est inventée ; le Gymnase Clémenceau (page badminton) existe vraiment, mais les entraînements de la ligue qui y ont lieu sont inventés.
