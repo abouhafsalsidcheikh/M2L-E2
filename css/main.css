@@ -1,0 +1,563 @@
+/*
+    Projet  : Site de la M2L (PPE1 WEB-M2L) - Plot 2 : bâtiment A, 2e étage
+    Fichier : css/main.css - feuille de style UNIQUE, commune à toutes les pages
+    Auteur  : Abouhafs Alsidcheikh
+    Version : 1.0 - 09/12/2026
+
+    Sommaire :
+        1. Variables (couleurs, tailles)
+        2. Base de la page
+        3. En-tête et menu du site
+        4. Liste des rubriques
+        5. Rubriques (sections) et lien de retour
+        6. Contenus : frise, listes, cartes, étiquettes, figure, adresse
+        7. Tableaux
+        8. Pied de page
+        9. Adaptation aux petits écrans
+*/
+
+
+/* ========== 1. Variables ========== */
+
+/* Couleurs reprises du logo de la M2L (jaune, noir, rouge) */
+:root {
+    --jaune: #F2B705;
+    --noir: #1A1A1A;
+    --rouge: #C8102E;
+    --gris-fond: #F4F5F7;
+    --gris-bord: #DADDE2;
+    --gris-texte: #555B66;
+    --blanc: #FFFFFF;
+
+    /* Couleur propre à chaque sport (valeur par défaut : rouge M2L) */
+    --accent: var(--rouge);
+    --accent-clair: #FBE7EA;
+
+    --rayon: 10px;
+    --ombre: 0 2px 8px rgba(0, 0, 0, 0.08);
+    --largeur-max: 1000px;
+}
+
+/* Une couleur d'accent par page sport : il suffit de mettre la classe sur <body> */
+body.sport-volley {
+    --accent: #0B5FA5;
+    --accent-clair: #E3EEF8;
+}
+
+body.sport-escrime {
+    --accent: #7A1F3D;
+    --accent-clair: #F5E6EC;
+}
+
+body.sport-badminton {
+    --accent: #1F7A4D;
+    --accent-clair: #E4F3EB;
+}
+
+
+/* ========== 2. Base de la page ========== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;    /* défilement doux vers les ancres */
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Verdana, Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--noir);
+    background-color: var(--gris-fond);
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.2;
+}
+
+a {
+    color: var(--accent);
+}
+
+a:hover,
+a:focus {
+    color: var(--noir);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* ========== 3. En-tête et menu du site ========== */
+
+.entete {
+    background-color: var(--noir);
+    color: var(--blanc);
+    border-bottom: 6px solid var(--jaune);
+}
+
+.entete-contenu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    max-width: var(--largeur-max);
+    margin: 0 auto;
+    padding: 20px 16px;
+}
+
+.entete-titre {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.entete h1 {
+    margin: 0;
+    font-size: 2.2rem;
+}
+
+.surtitre {
+    margin: 0;
+    color: var(--jaune);
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.sous-titre {
+    margin: 4px 0 0;
+    color: #C9CDD4;
+    font-size: 0.95rem;
+}
+
+/* Le logo M2L (fond blanc) est posé sur une petite carte blanche */
+.logo-m2l {
+    flex-shrink: 0;
+    order: 2;                   /* logo M2L à droite, logo de la ligue à gauche */
+    padding: 6px 10px;
+    background-color: var(--blanc);
+    border-radius: var(--rayon);
+}
+
+.logo-m2l img {
+    display: block;
+    width: 110px;
+}
+
+.logo-ligue {
+    flex-shrink: 0;
+    width: 88px;
+}
+
+/* Menu du site : liens vers les autres pages */
+.menu-site {
+    background-color: #2A2A2A;
+}
+
+.menu-site ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    max-width: var(--largeur-max);
+    margin: 0 auto;
+    padding: 0 16px;
+    list-style: none;
+}
+
+.menu-site a {
+    display: block;
+    padding: 12px 16px;
+    color: var(--blanc);
+    text-decoration: none;
+    border-bottom: 4px solid transparent;
+}
+
+.menu-site a:hover,
+.menu-site a:focus {
+    color: var(--jaune);
+}
+
+/* Page en cours : soulignée en jaune */
+.menu-site a[aria-current="page"] {
+    color: var(--jaune);
+    font-weight: bold;
+    border-bottom-color: var(--jaune);
+}
+
+
+/* ========== 4. Liste des rubriques ========== */
+
+.contenu {
+    max-width: var(--largeur-max);
+    margin: 0 auto;
+    padding: 24px 16px 8px;
+}
+
+.rubriques {
+    padding: 20px 24px;
+    background-color: var(--blanc);
+    border-top: 5px solid var(--accent);
+    border-radius: var(--rayon);
+    box-shadow: var(--ombre);
+}
+
+.rubriques h2 {
+    margin-top: 0;
+}
+
+/* Les rubriques sont présentées en grille de boutons numérotés */
+.rubriques ol {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: rubrique;
+}
+
+.rubriques li {
+    counter-increment: rubrique;
+}
+
+.rubriques a {
+    display: block;
+    padding: 10px 14px;
+    color: var(--noir);
+    font-weight: 600;
+    text-decoration: none;
+    background-color: var(--accent-clair);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+}
+
+/* Numéro de la rubrique ajouté automatiquement devant le lien */
+.rubriques a::before {
+    content: counter(rubrique) ". ";
+    color: var(--accent);
+}
+
+.rubriques a:hover,
+.rubriques a:focus {
+    color: var(--blanc);
+    background-color: var(--accent);
+}
+
+.rubriques a:hover::before,
+.rubriques a:focus::before {
+    color: var(--blanc);
+}
+
+
+/* ========== 5. Rubriques (sections) et lien de retour ========== */
+
+.rubrique {
+    margin: 24px 0;
+    padding: 8px 24px 20px;
+    background-color: var(--blanc);
+    border-radius: var(--rayon);
+    box-shadow: var(--ombre);
+    scroll-margin-top: 16px;    /* laisse un peu d'espace au-dessus quand on arrive par une ancre */
+}
+
+.rubrique h2 {
+    padding-bottom: 8px;
+    color: var(--accent);
+    border-bottom: 2px solid var(--accent-clair);
+}
+
+/* La rubrique atteinte par un lien est mise en évidence */
+.rubrique:target {
+    outline: 3px solid var(--jaune);
+}
+
+/* Lien "Retour aux rubriques" en bas de chaque section */
+.retour {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 6px 14px;
+    color: var(--noir);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    background-color: var(--jaune);
+    border-radius: 20px;
+}
+
+.retour::before {
+    content: "\2191  ";         /* flèche vers le haut */
+}
+
+.retour:hover,
+.retour:focus {
+    color: var(--blanc);
+    background-color: var(--noir);
+}
+
+
+/* ========== 6. Contenus ========== */
+
+/* Frise chronologique (Historique) */
+.frise {
+    margin: 16px 0 0;
+    padding: 0 0 0 20px;
+    list-style: none;
+    border-left: 3px solid var(--accent-clair);
+}
+
+.frise li {
+    position: relative;
+    margin-bottom: 10px;
+}
+
+/* Point sur la ligne de la frise */
+.frise li::before {
+    content: "";
+    position: absolute;
+    top: 8px;
+    left: -27px;
+    width: 11px;
+    height: 11px;
+    background-color: var(--accent);
+    border-radius: 50%;
+}
+
+.annee {
+    display: inline-block;
+    min-width: 52px;
+    margin-right: 6px;
+    color: var(--accent);
+    font-weight: bold;
+}
+
+/* Deux colonnes : texte à gauche, illustration à droite (Règles) */
+.deux-colonnes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.liste-puces {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.liste-puces li {
+    margin-bottom: 8px;
+}
+
+.liste-puces li::marker {
+    color: var(--accent);
+}
+
+.illustration {
+    margin: 0;
+    text-align: center;
+}
+
+.illustration figcaption {
+    margin-top: 6px;
+    color: var(--gris-texte);
+    font-size: 0.85rem;
+    font-style: italic;
+}
+
+/* Cartes (Entraîneurs) */
+.cartes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+}
+
+.carte {
+    padding: 16px;
+    background-color: var(--gris-fond);
+    border-top: 4px solid var(--accent);
+    border-radius: var(--rayon);
+}
+
+.carte h3 {
+    margin: 0;
+}
+
+.carte p {
+    margin: 8px 0 0;
+}
+
+.carte .role {
+    color: var(--accent);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* Étiquettes (Catégories) */
+.etiquettes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.etiquettes li {
+    padding: 8px 14px;
+    font-weight: bold;
+    text-align: center;
+    background-color: var(--accent-clair);
+    border: 1px solid var(--accent);
+    border-radius: 8px;
+}
+
+.etiquettes small {
+    display: block;
+    color: var(--gris-texte);
+    font-weight: normal;
+}
+
+/* Adresse (Lieu d'entraînement) */
+.adresse {
+    display: inline-block;
+    padding: 12px 18px;
+    font-style: normal;
+    background-color: var(--gris-fond);
+    border-left: 4px solid var(--jaune);
+    border-radius: 6px;
+}
+
+/* Liens vers les vidéos */
+.liens-videos {
+    padding: 0;
+    list-style: none;
+}
+
+.liens-videos li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 8px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--gris-bord);
+}
+
+.liens-videos li::before {
+    content: "\25B6";           /* triangle "lecture" */
+    color: var(--rouge);
+}
+
+.liens-videos small {
+    color: var(--gris-texte);
+}
+
+/* Adresse mail mise en avant (Contact) */
+.contact-mail a {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+
+/* ========== 7. Tableaux ========== */
+
+.tableau {
+    width: 100%;
+    border-collapse: collapse;  /* bordures des cellules fusionnées */
+    caption-side: top;          /* titre du tableau au-dessus */
+    empty-cells: show;
+}
+
+.tableau caption {
+    padding-bottom: 8px;
+    color: var(--gris-texte);
+    font-style: italic;
+    text-align: left;
+}
+
+.tableau th,
+.tableau td {
+    padding: 10px 12px;
+    text-align: left;
+    border: 1px solid var(--gris-bord);
+}
+
+.tableau th {
+    color: var(--blanc);
+    background-color: var(--accent);
+}
+
+/* Une ligne sur deux légèrement colorée pour la lisibilité */
+.tableau tbody tr:nth-child(even) {
+    background-color: var(--accent-clair);
+}
+
+.tableau tbody tr:hover {
+    background-color: #FFF4CC;
+}
+
+
+/* ========== 8. Pied de page ========== */
+
+.pied {
+    margin-top: 24px;
+    padding: 20px 16px;
+    color: #C9CDD4;
+    font-size: 0.9rem;
+    text-align: center;
+    background-color: var(--noir);
+    border-top: 6px solid var(--jaune);
+}
+
+.pied p {
+    margin: 4px 0;
+}
+
+.pied a {
+    color: var(--jaune);
+}
+
+
+/* ========== 9. Adaptation aux petits écrans ========== */
+
+@media (max-width: 700px) {
+
+    .entete-contenu {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .logo-m2l {
+        order: 0;               /* sur téléphone, le logo M2L repasse en haut */
+    }
+
+    .entete h1 {
+        font-size: 1.7rem;
+    }
+
+    .logo-ligue {
+        width: 64px;
+    }
+
+    .deux-colonnes {
+        grid-template-columns: 1fr;
+    }
+
+    .rubrique {
+        padding: 4px 16px 16px;
+    }
+
+    /* Cellules plus serrées pour que les tableaux tiennent dans la largeur */
+    .tableau th,
+    .tableau td {
+        padding: 8px 6px;
+        font-size: 0.9rem;
+    }
+}

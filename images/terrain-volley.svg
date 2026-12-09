@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Schéma d'un terrain de volley-ball vu de dessus (échelle : 1 m = 20 px)
+    Auteur  : Abouhafs Alsidcheikh
+    Version : 1.0
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 260" width="440" height="260" role="img" aria-labelledby="titre desc">
+    <title id="titre">Terrain de volley-ball</title>
+    <desc id="desc">Terrain de 18 mètres sur 9, coupé en deux par le filet, avec une ligne d'attaque à 3 mètres du filet de chaque côté.</desc>
+
+    <!-- Zone libre autour du terrain -->
+    <rect x="0" y="0" width="440" height="260" rx="10" fill="#E8F0F8"/>
+
+    <!-- Terrain : 18 m x 9 m -->
+    <rect x="40" y="40" width="360" height="180" fill="#F7C873" stroke="#FFFFFF" stroke-width="4"/>
+
+    <!-- Zones avant (3 m de chaque côté du filet) -->
+    <rect x="160" y="40" width="60" height="180" fill="#F2B705" opacity="0.55"/>
+    <rect x="220" y="40" width="60" height="180" fill="#F2B705" opacity="0.55"/>
+
+    <!-- Lignes d'attaque -->
+    <line x1="160" y1="40" x2="160" y2="220" stroke="#FFFFFF" stroke-width="3"/>
+    <line x1="280" y1="40" x2="280" y2="220" stroke="#FFFFFF" stroke-width="3"/>
+
+    <!-- Filet -->
+    <line x1="220" y1="28" x2="220" y2="232" stroke="#1A1A1A" stroke-width="5"/>
+    <circle cx="220" cy="28" r="5" fill="#1A1A1A"/>
+    <circle cx="220" cy="232" r="5" fill="#1A1A1A"/>
+
+    <!-- Textes -->
+    <g font-family="Arial, Helvetica, sans-serif" fill="#1A1A1A" text-anchor="middle">
+        <text x="220" y="18" font-size="13" font-weight="bold">Filet</text>
+        <text x="220" y="252" font-size="13">18 m</text>
+        <text x="100" y="135" font-size="13">Zone arrière</text>
+        <text x="340" y="135" font-size="13">Zone arrière</text>
+        <text x="190" y="135" font-size="11">3 m</text>
+        <text x="250" y="135" font-size="11">3 m</text>
+        <text x="20" y="134" font-size="13" transform="rotate(-90 20 130)">9 m</text>
+    </g>
+</svg>
