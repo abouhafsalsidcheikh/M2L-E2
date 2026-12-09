@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<!--
+    ============================================================
+    Fichier     : badminton.html
+    Projet      : PPE1 - Mission WEB-M2L 2026
+    Description : Page de présentation de la Ligue de Badminton
+                  (ligue n°02 - plot 2 - bureau A208, bâtiment A)
+    Auteur      : Adam CHIBOUB - 1SIO Grp1
+    Version     : 1.0
+    Date        : décembre 2026
+    Feuille CSS : css/main.css (feuille unique du site)
+    ============================================================
+-->
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Adam CHIBOUB">
+    <title>Ligue de Badminton - Maison des Ligues de Lorraine</title>
+    <!-- Style externe : une seule feuille de style pour tout le site -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+    <!-- ===================== EN-TÊTE ===================== -->
+    <header class="entete">
+        <svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Logo de la Ligue de Badminton">
+        <!-- Logo de la Ligue de Badminton : un volant stylisé (auteur : Adam CHIBOUB) -->
+        <circle cx="50" cy="50" r="48" fill="#0b4f8a"/>
+        <polygon points="30,22 70,22 58,62 42,62" fill="#ffffff"/>
+        <line x1="40" y1="22" x2="46" y2="62" stroke="#0b4f8a" stroke-width="2"/>
+        <line x1="50" y1="22" x2="50" y2="62" stroke="#0b4f8a" stroke-width="2"/>
+        <line x1="60" y1="22" x2="54" y2="62" stroke="#0b4f8a" stroke-width="2"/>
+        <line x1="34" y1="36" x2="66" y2="36" stroke="#0b4f8a" stroke-width="2"/>
+        <ellipse cx="50" cy="68" rx="10" ry="8" fill="#f2b705"/>
+        </svg>
+        <div class="titre-site">
+            <h1>Ligue de Badminton</h1>
+            <p class="sous-titre">Maison des Ligues de Lorraine &ndash; Bâtiment A, 2<sup>e</sup> étage</p>
+        </div>
+    </header>
+
+    <main class="conteneur">
+
+        <!-- ===================== SOMMAIRE (liste des rubriques) ===================== -->
+        <section id="sommaire" class="bloc">
+            <h2>Sommaire</h2>
+            <ul class="menu-rubriques">
+                <li><a href="#historique">Historique du sport</a></li>
+                <li><a href="#regles">Règles du sport</a></li>
+                <li><a href="#entraineurs">Les entraîneurs</a></li>
+                <li><a href="#categories">Les catégories</a></li>
+                <li><a href="#lieux">Lieu d'entraînement</a></li>
+                <li><a href="#jours">Jours d'entraînement</a></li>
+                <li><a href="#calendrier">Calendrier des matchs</a></li>
+                <li><a href="#videos">Vidéos</a></li>
+                <li><a href="#contact">Adresse de contact</a></li>
+            </ul>
+        </section>
+
+        <!-- ===================== HISTORIQUE ===================== -->
+        <section id="historique" class="bloc">
+            <h2>Historique du sport</h2>
+            <p>
+                Le badminton descend d'un très ancien jeu de volant pratiqué en Asie et en Europe.
+                Sa forme moderne s'est développée en Inde au XIX<sup>e</sup> siècle, sous le nom de
+                <span class="important">« Poona »</span>, avant d'être ramenée en Angleterre par des officiers britanniques.
+            </p>
+            <p>
+                Le sport doit son nom à <span class="important">Badminton House</span>, la propriété du duc de Beaufort
+                en Angleterre, où il était joué vers 1873. La fédération internationale est créée en 1934,
+                et le badminton devient sport olympique aux Jeux de Barcelone en 1992.
+            </p>
+            <a href="#sommaire" class="retour">&uarr; Retour au sommaire</a>
+        </section>
+
+        <!-- ===================== RÈGLES ===================== -->
+        <section id="regles" class="bloc">
+            <h2>Règles du sport</h2>
+            <ul>
+                <li>Le badminton se joue en <span class="important">simple</span> (1 contre 1) ou en <span class="important">double</span> (2 contre 2, double mixte compris).</li>
+                <li>Un match se joue en <span class="important">2 sets gagnants</span> de 21 points.</li>
+                <li>Chaque échange rapporte un point, quel que soit le joueur qui sert.</li>
+                <li>À 20-20, il faut 2 points d'écart pour gagner le set, dans la limite de 30 points.</li>
+                <li>Le service se fait en diagonale, par le bas, sous la taille du serveur.</li>
+                <li>Le volant ne doit toucher le sol qu'une fois : s'il tombe dans le camp adverse, le point est gagné.</li>
+                <li>Le terrain mesure 13,40 m de long ; le filet est placé à 1,55 m de hauteur.</li>
+            </ul>
+            <a href="#sommaire" class="retour">&uarr; Retour au sommaire</a>
+        </section>
+
+        <!-- ===================== ENTRAÎNEURS ===================== -->
+        <section id="entraineurs" class="bloc">
+            <h2>Les entraîneurs</h2>
+            <!-- Exemple : noms à remplacer par ceux des entraîneurs de la ligue -->
+            <div class="cartes">
+                <div class="carte">
+                    <h3>Entraîneur 1</h3>
+                    <p>Responsable des jeunes (Minibad à Cadets)</p>
+                </div>
+                <div class="carte">
+                    <h3>Entraîneur 2</h3>
+                    <p>Responsable des seniors et de la compétition</p>
+                </div>
+                <div class="carte">
+                    <h3>Entraîneur 3</h3>
+                    <p>Responsable du badminton loisir et vétérans</p>
+                </div>
+            </div>
+            <a href="#sommaire" class="retour">&uarr; Retour au sommaire</a>
+        </section>
+
+        <!-- ===================== CATÉGORIES ===================== -->
+        <section id="categories" class="bloc">
+            <h2>Les catégories</h2>
+            <ul>
+                <li><span class="important">Minibad</span> : moins de 9 ans</li>
+                <li><span class="important">Poussins</span> : 9-10 ans</li>
+                <li><span class="important">Benjamins</span> : 11-12 ans</li>
+                <li><span class="important">Minimes</span> : 13-14 ans</li>
+                <li><span class="important">Cadets</span> : 15-16 ans</li>
+                <li><span class="important">Juniors</span> : 17-18 ans</li>
+                <li><span class="important">Seniors</span> : 19-34 ans</li>
+                <li><span class="important">Vétérans</span> : 35 ans et plus</li>
+            </ul>
+            <a href="#sommaire" class="retour">&uarr; Retour au sommaire</a>
+        </section>
+
+        <!-- ===================== LIEU D'ENTRAÎNEMENT ===================== -->
+        <section id="lieux" class="bloc">
+            <h2>Lieu d'entraînement</h2>
+            <p>
+                Les entraînements ont lieu au <span class="important">gymnase de la ligue</span>
+                (adresse à compléter).
+            </p>
+            <p>
+                Les réunions de la ligue se tiennent à la Maison des Ligues de Lorraine,
+                dans la salle de réunion du 2<sup>e</sup> étage du bâtiment A.
+            </p>
+            <a href="#sommaire" class="retour">&uarr; Retour au sommaire</a>
+        </section>
+
+        <!-- ===================== JOURS D'ENTRAÎNEMENT ===================== -->
+        <section id="jours" class="bloc">
+            <h2>Jours d'entraînement</h2>
+            <!-- Exemple d'horaires : à adapter -->
+            <table class="tableau">
+                <thead>
+                    <tr>
+                        <th>Jour</th>
+                        <th>Horaires</th>
+                        <th>Public</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Mardi</td>
+                        <td>18h00 - 20h00</td>
+                        <td>Jeunes (Minibad à Cadets)</td>
+                    </tr>
+                    <tr>
+                        <td>Jeudi</td>
+                        <td>19h00 - 21h30</td>
+                        <td>Seniors et compétition</td>
+                    </tr>
+                    <tr>
+                        <td>Samedi</td>
+                        <td>10h00 - 12h00</td>
+                        <td>Loisir et vétérans</td>
+                    </tr>
+                </tbody>
+            </table>
+            <a href="#sommaire" class="retour">&uarr; Retour au sommaire</a>
+        </section>
+
+        <!-- ===================== CALENDRIER DES MATCHS (tableau demandé) ===================== -->
+        <section id="calendrier" class="bloc">
+            <h2>Calendrier des matchs</h2>
+            <!-- Exemple de calendrier : dates et adversaires à adapter -->
+            <table class="tableau">
+                <caption>Saison 2026-2027</caption>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Rencontre</th>
+                        <th>Lieu</th>
+                        <th>Heure</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>10/01/2027</td>
+                        <td>Équipe 1 - Équipe A</td>
+                        <td>Domicile</td>
+                        <td>14h00</td>
+                    </tr>
+                    <tr>
+                        <td>24/01/2027</td>
+                        <td>Équipe B - Équipe 1</td>
+                        <td>Extérieur</td>
+                        <td>14h00</td>
+                    </tr>
+                    <tr>
+                        <td>07/02/2027</td>
+                        <td>Équipe 1 - Équipe C</td>
+                        <td>Domicile</td>
+                        <td>15h00</td>
+                    </tr>
+                    <tr>
+                        <td>07/03/2027</td>
+                        <td>Équipe D - Équipe 1</td>
+                        <td>Extérieur</td>
+                        <td>14h30</td>
+                    </tr>
+                    <tr>
+                        <td>21/03/2027</td>
+                        <td>Équipe 1 - Équipe E</td>
+                        <td>Domicile</td>
+                        <td>14h00</td>
+                    </tr>
+                </tbody>
+            </table>
+            <a href="#sommaire" class="retour">&uarr; Retour au sommaire</a>
+        </section>
+
+        <!-- ===================== VIDÉOS (critère d'évaluation) ===================== -->
+        <section id="videos" class="bloc">
+            <h2>Vidéos</h2>
+            <p>Pour avoir une idée du sport, regardez ces vidéos :</p>
+            <ul>
+                <li><a href="https://www.youtube.com/results?search_query=badminton+r%C3%A8gles+du+jeu" target="_blank">Les règles du badminton en vidéo</a></li>
+                <li><a href="https://www.youtube.com/results?search_query=badminton+meilleurs+%C3%A9changes" target="_blank">Les plus beaux échanges de badminton</a></li>
+            </ul>
+            <a href="#sommaire" class="retour">&uarr; Retour au sommaire</a>
+        </section>
+
+        <!-- ===================== CONTACT ===================== -->
+        <section id="contact" class="bloc">
+            <h2>Adresse de contact</h2>
+            <p>
+                <span class="important">Ligue de Badminton (ligue n°02)</span><br>
+                Maison des Ligues de Lorraine<br>
+                Bâtiment A &ndash; 2<sup>e</sup> étage &ndash; Bureau A208
+            </p>
+            <p>
+                Mail : <a href="mailto:badminton@m2l.fr">badminton@m2l.fr</a>
+            </p>
+            <a href="#sommaire" class="retour">&uarr; Retour au sommaire</a>
+        </section>
+
+    </main>
+
+    <!-- ===================== PIED DE PAGE ===================== -->
+    <footer class="pied">
+        <p>Ligue de Badminton &ndash; Maison des Ligues de Lorraine &ndash; Site réalisé par Adam CHIBOUB (1SIO Grp1) &ndash; 2026</p>
+    </footer>
+
+</body>
+</html>
