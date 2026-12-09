@@ -4,7 +4,7 @@
     Fichier : index.html - page d'accueil : présentation de la Maison des Ligues de Lorraine
               (fichier d'entrée du site)
     Auteur  : Abouhafs Alsidcheikh
-    Version : 1.0 - 09/12/2026
+    Version : 2.0 - 09/12/2026
     Sources : documents « M2L-Organisation » et « Annexe-Plan Bâtiment A »
     Style   : css/main.css (feuille unique, commune à tout le site)
 -->
@@ -14,42 +14,55 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="description" content="Maison des Ligues de Lorraine : mission, financement, services proposés aux ligues sportives, bureaux des ligues et contact du directeur.">
         <title>Maison des Ligues de Lorraine - Accueil</title>
+        <!-- Polices Barlow (titres et texte) -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&amp;family=Barlow+Condensed:wght@600;700&amp;display=swap">
         <link rel="stylesheet" href="css/main.css">
     </head>
 
-    <!-- La classe "page-accueil" adapte l'en-tête (logo M2L à gauche) dans main.css -->
-    <body class="page-accueil">
+    <!-- Sans classe "sport-...", la page garde la couleur d'accent de la M2L (rouge) -->
+    <body>
 
-        <!-- ===== En-tête : logo, titre et menu du site ===== -->
-        <header class="entete">
-            <div class="entete-contenu">
-                <a class="logo-m2l" href="index.html" title="Accueil de la M2L">
-                    <img src="images/logo-m2l.png" alt="Logo de la Maison des Ligues" width="134" height="91">
+        <a class="lien-evitement" href="#rubriques">Aller au contenu</a>
+
+        <!-- ===== Bandeau : logo de la M2L et menu du site ===== -->
+        <header class="bandeau">
+            <div class="bandeau-interieur">
+                <a class="marque" href="index.html">
+                    <img src="images/logo-m2l.png" alt="Maison des Ligues - accueil" width="267" height="182">
                 </a>
-
-                <div class="entete-titre">
-                    <div>
-                        <p class="surtitre">Comité Régional Olympique et Sportif de Lorraine</p>
-                        <h1>Maison des Ligues de Lorraine</h1>
-                        <p class="sous-titre">Des espaces et des services au service des ligues sportives régionales</p>
-                    </div>
-                </div>
+                <nav class="menu-site" aria-label="Pages du site">
+                    <ul>
+                        <li><a href="index.html" aria-current="page">Accueil</a></li>
+                        <li><a href="volley.html">Volley</a></li>
+                        <li><a href="escrime.html">Escrime</a></li>
+                        <li><a href="badminton.html">Badminton</a></li>
+                    </ul>
+                </nav>
             </div>
-
-            <!-- Menu commun à toutes les pages du site -->
-            <nav class="menu-site" aria-label="Pages du site">
-                <ul>
-                    <li><a href="index.html" aria-current="page">Accueil M2L</a></li>
-                    <li><a href="volley.html">Volley</a></li>
-                    <li><a href="escrime.html">Escrime</a></li>
-                    <li><a href="badminton.html">Badminton</a></li>
-                </ul>
-            </nav>
         </header>
 
-        <main class="contenu">
+        <!-- ===== En-tête de la page, avec les chiffres clés ===== -->
+        <div class="entete-page">
+            <div class="entete-page-interieur">
+                <div>
+                    <p class="surtitre">Comité Régional Olympique et Sportif de Lorraine</p>
+                    <h1>Maison des Ligues de Lorraine</h1>
+                    <p class="chapeau">Des bureaux, des salles et des services partagés pour les ligues sportives régionales, réunis sur un même site.</p>
+                    <ul class="chiffres">
+                        <li><strong>4</strong> bâtiments</li>
+                        <li><strong>80</strong> bureaux</li>
+                        <li><strong>24</strong> structures hébergées</li>
+                        <li><strong>200</strong> places d'amphithéâtre</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
 
-            <!-- ===== Liste des rubriques (chaque lien mène à une ancre de la page) ===== -->
+        <div class="page">
+
+            <!-- ===== Liste des rubriques (liens vers les ancres de la page) ===== -->
             <nav id="rubriques" class="rubriques" aria-label="Rubriques de la page">
                 <h2>Rubriques</h2>
                 <ol>
@@ -61,269 +74,279 @@
                 </ol>
             </nav>
 
-            <!-- ===== Accès rapide aux sites des ligues du 2e étage ===== -->
-            <section class="acces-ligues" aria-labelledby="titre-acces">
-                <h2 id="titre-acces">Les ligues du 2<sup>e</sup> étage</h2>
-                <ul>
-                    <li>
-                        <a class="sport-volley" href="volley.html">
-                            <strong>Volley</strong>
-                            <small>Bureau A201</small>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="sport-escrime" href="escrime.html">
-                            <strong>Escrime</strong>
-                            <small>Bureau A207</small>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="sport-badminton" href="badminton.html">
-                            <strong>Badminton</strong>
-                            <small>Bureau A210</small>
-                        </a>
-                    </li>
-                </ul>
-            </section>
+            <main class="contenu">
 
-            <!-- ===== 1. Mission ===== -->
-            <section id="mission" class="rubrique">
-                <h2>Mission</h2>
-                <p>
-                    La <strong>Maison des Ligues de Lorraine (M2L)</strong> a pour mission de fournir des
-                    <strong>espaces</strong> et des <strong>services</strong> aux ligues sportives régionales
-                    et aux autres structures qu'elle héberge : comités départementaux, le CROSL et le
-                    CDOS (Comité Départemental Olympique et Sportif).
-                </p>
-                <p>
-                    Le site compte quatre bâtiments. Les étages des bâtiments A et C accueillent les bureaux
-                    des ligues. Le rez-de-chaussée regroupe les espaces partagés : un amphithéâtre de
-                    200 places, huit salles de réunion de 12 à 50 places, une salle de convivialité, une salle
-                    de formation multimédia et l'accueil.
-                </p>
-                <ul class="chiffres">
-                    <li><strong>4</strong> bâtiments</li>
-                    <li><strong>80</strong> bureaux</li>
-                    <li><strong>24</strong> structures hébergées</li>
-                    <li><strong>200</strong> places dans l'amphithéâtre</li>
-                </ul>
-                <a class="retour" href="#rubriques">Retour aux rubriques</a>
-            </section>
+                <!-- ===== Accès direct aux pages des ligues du 2e étage ===== -->
+                <section class="acces-ligues" aria-labelledby="titre-acces">
+                    <h2 id="titre-acces">Les ligues du 2<sup>e</sup> étage</h2>
+                    <ul>
+                        <li class="sport-volley">
+                            <a href="volley.html"><strong>Volley</strong> <small>Bureau A201 &middot; ligue n°10</small></a>
+                        </li>
+                        <li class="sport-escrime">
+                            <a href="escrime.html"><strong>Escrime</strong> <small>Bureau A207 &middot; ligue n°05</small></a>
+                        </li>
+                        <li class="sport-badminton">
+                            <a href="badminton.html"><strong>Badminton</strong> <small>Bureau A210 &middot; ligue n°02</small></a>
+                        </li>
+                    </ul>
+                </section>
 
-            <!-- ===== 2. Financement ===== -->
-            <section id="financement" class="rubrique">
-                <h2>Financement</h2>
-                <ul class="liste-puces">
-                    <li>La M2L est un établissement du <strong>Conseil Régional de Lorraine</strong>, qui la finance à <strong>100 %</strong> : son fonctionnement comme la construction récente des bâtiments C et D.</li>
-                    <li>Sa gestion est partagée entre le Conseil Régional et le <strong>CROSL</strong> (Comité Régional Olympique et Sportif de Lorraine) grâce à une convention de cogestion. Le CROSL est une association financée par le ministère des Sports via le CNDS.</li>
-                    <li>Les structures hébergées ne paient pas de loyer mais une <strong>participation aux charges</strong> (chauffage, électricité, nettoyage, accès Internet) de <strong>5 € par m² et par mois</strong>. Le téléphone est refacturé chaque trimestre.</li>
-                </ul>
+                <!-- ===== 1. Mission ===== -->
+                <section id="mission" class="rubrique">
+                    <h2>Mission</h2>
+                    <p>
+                        La <strong>Maison des Ligues de Lorraine (M2L)</strong> fournit des
+                        <strong>espaces</strong> et des <strong>services</strong> aux ligues sportives régionales
+                        et aux autres structures qu'elle héberge : comités départementaux, le CROSL et le
+                        CDOS (Comité Départemental Olympique et Sportif).
+                    </p>
+                    <p>
+                        Le site compte quatre bâtiments. Les étages des bâtiments A et C accueillent les bureaux
+                        des ligues. Le rez-de-chaussée regroupe les espaces partagés : un amphithéâtre de
+                        200 places, huit salles de réunion de 12 à 50 places, une salle de convivialité, une salle
+                        de formation multimédia et l'accueil.
+                    </p>
+                    <a class="retour" href="#rubriques">Retour aux rubriques</a>
+                </section>
 
-                <table class="tableau">
-                    <caption>Réservation des salles : les quatre niveaux de tarification</caption>
-                    <thead>
-                        <tr>
-                            <th scope="col">Qui réserve ?</th>
-                            <th scope="col">Conditions</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>Ligues hébergées</td>
-                            <td>6 réservations gratuites par an, plus une demi-journée d'amphithéâtre</td>
-                        </tr>
-                        <tr>
-                            <td>Clubs sportifs et comités départementaux</td>
-                            <td>1<sup>er</sup> niveau de tarif</td>
-                        </tr>
-                        <tr>
-                            <td>Associations, lycées et collèges</td>
-                            <td>2<sup>e</sup> niveau de tarif</td>
-                        </tr>
-                        <tr>
-                            <td>Autres organismes et sociétés privées</td>
-                            <td>Tarif le plus élevé</td>
-                        </tr>
-                    </tbody>
-                </table>
-                <a class="retour" href="#rubriques">Retour aux rubriques</a>
-            </section>
-
-            <!-- ===== 3. Services proposés ===== -->
-            <section id="services" class="rubrique">
-                <h2>Services proposés</h2>
-                <div class="cartes">
-                    <article class="carte">
-                        <h3>Internet et Wifi</h3>
-                        <p>Un accès Internet partagé pour toutes les ligues et un réseau Wifi gratuit pour les visiteurs, dans les salles de réunion comme dans les étages.</p>
-                    </article>
-                    <article class="carte">
-                        <h3>Téléphonie</h3>
-                        <p>Chaque bureau est équipé d'un téléphone fourni par la M2L. La consommation est suivie poste par poste.</p>
-                    </article>
-                    <article class="carte">
-                        <h3>Impressions et courrier</h3>
-                        <p>Des imprimantes numériques partagées dans la salle de reprographie et une machine à affranchir, facturée au coût de l'envoi.</p>
-                    </article>
-                    <article class="carte">
-                        <h3>Réservation de salles</h3>
-                        <p>Amphithéâtre, salles de réunion et salle de convivialité, à réserver en ligne sur l'intranet, en journée comme en soirée.</p>
-                    </article>
-                    <article class="carte">
-                        <h3>Stockage et sauvegarde</h3>
-                        <p>Un serveur de documents (textes officiels, modèles de statuts, programmes de formation) qui sert aussi à sauvegarder les données des ligues.</p>
-                    </article>
-                    <article class="carte">
-                        <h3>Site web et FAQ</h3>
-                        <p>Chaque ligue dispose d'un site qui présente son activité, où les internautes inscrits peuvent poser leurs questions et consulter la FAQ.</p>
-                    </article>
-                    <article class="carte">
-                        <h3>Matériel informatique</h3>
-                        <p>Installation des nouveaux ordinateurs et imprimantes des ligues : antivirus, mises à jour, sauvegarde et nom de poste selon les règles de la M2L.</p>
-                    </article>
-                    <article class="carte">
-                        <h3>Bulletins de salaire</h3>
-                        <p>Le CROSL établit les fiches de paie et les déclarations des associations : 60 € par an, plus 5 € par bulletin.</p>
-                    </article>
-                    <article class="carte">
-                        <h3>Formations</h3>
-                        <p>Un catalogue de formations pour les bénévoles des clubs (législation, éthique, comptabilité associative), dans la salle multimédia de 24 postes.</p>
-                    </article>
-                </div>
-                <a class="retour" href="#rubriques">Retour aux rubriques</a>
-            </section>
-
-            <!-- ===== 4. Correspondance des bureaux et des ligues ===== -->
-            <section id="bureaux" class="rubrique">
-                <h2>Bureaux et ligues</h2>
-                <p>Les ligues occupent les quatre étages du bâtiment A. Les ligues du 2<sup>e</sup> étage ont leur propre page sur ce site.</p>
-                <table class="tableau">
-                    <caption>Correspondance des bureaux et des ligues - bâtiment A</caption>
-                    <thead>
-                        <tr>
-                            <th scope="col">Étage</th>
-                            <th scope="col">Bureau</th>
-                            <th scope="col">Ligue</th>
-                            <th scope="col">N° de ligue</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>1<sup>er</sup> étage</td>
-                            <td>A104</td>
-                            <td>Ligue d'athlétisme</td>
-                            <td>06</td>
-                        </tr>
-                        <tr>
-                            <td>1<sup>er</sup> étage</td>
-                            <td>A107</td>
-                            <td>Ligue de football</td>
-                            <td>03</td>
-                        </tr>
-                        <tr>
-                            <td>1<sup>er</sup> étage</td>
-                            <td>A108</td>
-                            <td>Ligue de taekwondo</td>
-                            <td>09</td>
-                        </tr>
-                        <tr class="ligne-plot">
-                            <td>2<sup>e</sup> étage</td>
-                            <td>A201</td>
-                            <td><a href="volley.html">Ligue de volley</a></td>
-                            <td>10</td>
-                        </tr>
-                        <tr class="ligne-plot">
-                            <td>2<sup>e</sup> étage</td>
-                            <td>A207</td>
-                            <td><a href="escrime.html">Ligue d'escrime</a></td>
-                            <td>05</td>
-                        </tr>
-                        <tr class="ligne-plot">
-                            <td>2<sup>e</sup> étage</td>
-                            <td>A210</td>
-                            <td><a href="badminton.html">Ligue de badminton</a></td>
-                            <td>02</td>
-                        </tr>
-                        <tr>
-                            <td>3<sup>e</sup> étage</td>
-                            <td>A303</td>
-                            <td>Ligue de natation</td>
-                            <td>04</td>
-                        </tr>
-                        <tr>
-                            <td>3<sup>e</sup> étage</td>
-                            <td>A306</td>
-                            <td>Ligue de judo</td>
-                            <td>11</td>
-                        </tr>
-                        <tr>
-                            <td>3<sup>e</sup> étage</td>
-                            <td>A309</td>
-                            <td>Ligue de rugby à 13</td>
-                            <td>07</td>
-                        </tr>
-                        <tr>
-                            <td>4<sup>e</sup> étage</td>
-                            <td>A404</td>
-                            <td>Ligue de karaté</td>
-                            <td>01</td>
-                        </tr>
-                        <tr>
-                            <td>4<sup>e</sup> étage</td>
-                            <td>A405</td>
-                            <td>Ligue de hockey</td>
-                            <td>08</td>
-                        </tr>
-                        <tr>
-                            <td>4<sup>e</sup> étage</td>
-                            <td>A408</td>
-                            <td>Ligue de rugby à 15</td>
-                            <td>12</td>
-                        </tr>
-                    </tbody>
-                </table>
-                <a class="retour" href="#rubriques">Retour aux rubriques</a>
-            </section>
-
-            <!-- ===== 5. Coordonnées du directeur ===== -->
-            <section id="directeur" class="rubrique">
-                <h2>Contacter le directeur</h2>
-                <div class="deux-colonnes">
-                    <div class="carte">
-                        <h3>M. Lucien Sapin</h3>
-                        <p class="role">Directeur de la Maison des Ligues de Lorraine</p>
-                        <address class="adresse">
-                            Maison des Ligues de Lorraine<br>
-                            Bureaux de l'administration, bâtiment C<br>
-                            1 avenue des Ligues<br>
-                            54000 Nancy
-                        </address>
-                        <p class="contact-mail">
-                            <a href="mailto:direction@m2l-lorraine.fr">direction@m2l-lorraine.fr</a>
-                        </p>
+                <!-- ===== 2. Financement ===== -->
+                <section id="financement" class="rubrique">
+                    <h2>Financement</h2>
+                    <ul class="liste-puces">
+                        <li>La M2L est un établissement du <strong>Conseil Régional de Lorraine</strong>, qui la finance à <strong>100 %</strong> : son fonctionnement comme la construction récente des bâtiments C et D.</li>
+                        <li>Sa gestion est partagée entre le Conseil Régional et le <strong>CROSL</strong> (Comité Régional Olympique et Sportif de Lorraine) par une convention de cogestion. Le CROSL est une association financée par le ministère des Sports via le CNDS.</li>
+                        <li>Les structures hébergées ne paient pas de loyer mais une <strong>participation aux charges</strong> (chauffage, électricité, nettoyage, accès Internet) de <strong>5 € par m² et par mois</strong>. Le téléphone est refacturé chaque trimestre.</li>
+                    </ul>
+                    <div class="defilement">
+                        <table class="tableau">
+                            <caption>Réservation des salles : les quatre niveaux de tarif</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Qui réserve ?</th>
+                                    <th scope="col">Conditions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Ligues hébergées</td>
+                                    <td>6 réservations gratuites par an, plus une demi-journée d'amphithéâtre</td>
+                                </tr>
+                                <tr>
+                                    <td>Clubs sportifs et comités départementaux</td>
+                                    <td>1<sup>er</sup> niveau de tarif</td>
+                                </tr>
+                                <tr>
+                                    <td>Associations, lycées et collèges</td>
+                                    <td>2<sup>e</sup> niveau de tarif</td>
+                                </tr>
+                                <tr>
+                                    <td>Autres organismes et sociétés privées</td>
+                                    <td>Tarif le plus élevé</td>
+                                </tr>
+                            </tbody>
+                        </table>
                     </div>
-                    <div>
-                        <p>
-                            Le directeur pilote l'ensemble de la Maison des Ligues : l'accueil des structures
-                            hébergées, la réservation des salles et les projets informatiques, comme la
-                            visioconférence ou la sécurité du réseau.
-                        </p>
-                        <p>
-                            Pour une demande d'hébergement, de réservation par une structure extérieure ou
-                            pour toute question sur les services, écrivez-lui ou passez à l'accueil, au
-                            rez-de-chaussée.
-                        </p>
-                    </div>
-                </div>
-                <a class="retour" href="#rubriques">Retour aux rubriques</a>
-            </section>
+                    <a class="retour" href="#rubriques">Retour aux rubriques</a>
+                </section>
 
-        </main>
+                <!-- ===== 3. Services proposés ===== -->
+                <section id="services" class="rubrique">
+                    <h2>Services proposés</h2>
+                    <div class="cartes">
+                        <article class="carte">
+                            <h3>Internet et Wifi</h3>
+                            <p>Un accès Internet partagé pour toutes les ligues et un Wifi gratuit pour les visiteurs, dans les salles comme dans les étages.</p>
+                        </article>
+                        <article class="carte">
+                            <h3>Téléphonie</h3>
+                            <p>Un téléphone fourni dans chaque bureau. La consommation est suivie poste par poste.</p>
+                        </article>
+                        <article class="carte">
+                            <h3>Impressions et courrier</h3>
+                            <p>Des imprimantes partagées en salle de reprographie et une machine à affranchir, facturée au coût de l'envoi.</p>
+                        </article>
+                        <article class="carte">
+                            <h3>Réservation de salles</h3>
+                            <p>Amphithéâtre, salles de réunion et salle de convivialité, à réserver sur l'intranet, en journée comme en soirée.</p>
+                        </article>
+                        <article class="carte">
+                            <h3>Stockage et sauvegarde</h3>
+                            <p>Un serveur de documents (textes officiels, modèles de statuts, formations) qui sauvegarde aussi les données des ligues.</p>
+                        </article>
+                        <article class="carte">
+                            <h3>Site web et FAQ</h3>
+                            <p>Un site par ligue pour présenter son activité, où les internautes inscrits posent leurs questions et consultent la FAQ.</p>
+                        </article>
+                        <article class="carte">
+                            <h3>Matériel informatique</h3>
+                            <p>Installation des postes et imprimantes des ligues : antivirus, mises à jour, sauvegarde et nommage selon les règles de la M2L.</p>
+                        </article>
+                        <article class="carte">
+                            <h3>Bulletins de salaire</h3>
+                            <p>Le CROSL établit les fiches de paie et les déclarations des associations : 60 € par an, plus 5 € par bulletin.</p>
+                        </article>
+                        <article class="carte">
+                            <h3>Formations</h3>
+                            <p>Des formations pour les bénévoles des clubs (législation, éthique, comptabilité associative) en salle multimédia.</p>
+                        </article>
+                    </div>
+                    <a class="retour" href="#rubriques">Retour aux rubriques</a>
+                </section>
+
+                <!-- ===== 4. Correspondance des bureaux et des ligues ===== -->
+                <section id="bureaux" class="rubrique">
+                    <h2>Bureaux et ligues</h2>
+                    <p>Les ligues occupent les quatre étages du bâtiment A. Celles du 2<sup>e</sup> étage, surlignées, ont leur page sur ce site.</p>
+                    <div class="defilement">
+                        <table class="tableau">
+                            <caption>Correspondance des bureaux et des ligues &middot; bâtiment A</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Étage</th>
+                                    <th scope="col">Bureau</th>
+                                    <th scope="col">Ligue</th>
+                                    <th scope="col">N° de ligue</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>1<sup>er</sup> étage</td>
+                                    <td>A104</td>
+                                    <td>Ligue d'athlétisme</td>
+                                    <td>06</td>
+                                </tr>
+                                <tr>
+                                    <td>1<sup>er</sup> étage</td>
+                                    <td>A107</td>
+                                    <td>Ligue de football</td>
+                                    <td>03</td>
+                                </tr>
+                                <tr>
+                                    <td>1<sup>er</sup> étage</td>
+                                    <td>A108</td>
+                                    <td>Ligue de taekwondo</td>
+                                    <td>09</td>
+                                </tr>
+                                <tr class="ligne-forte">
+                                    <td>2<sup>e</sup> étage</td>
+                                    <td>A201</td>
+                                    <td><a href="volley.html">Ligue de volley</a></td>
+                                    <td>10</td>
+                                </tr>
+                                <tr class="ligne-forte">
+                                    <td>2<sup>e</sup> étage</td>
+                                    <td>A207</td>
+                                    <td><a href="escrime.html">Ligue d'escrime</a></td>
+                                    <td>05</td>
+                                </tr>
+                                <tr class="ligne-forte">
+                                    <td>2<sup>e</sup> étage</td>
+                                    <td>A210</td>
+                                    <td><a href="badminton.html">Ligue de badminton</a></td>
+                                    <td>02</td>
+                                </tr>
+                                <tr>
+                                    <td>3<sup>e</sup> étage</td>
+                                    <td>A303</td>
+                                    <td>Ligue de natation</td>
+                                    <td>04</td>
+                                </tr>
+                                <tr>
+                                    <td>3<sup>e</sup> étage</td>
+                                    <td>A306</td>
+                                    <td>Ligue de judo</td>
+                                    <td>11</td>
+                                </tr>
+                                <tr>
+                                    <td>3<sup>e</sup> étage</td>
+                                    <td>A309</td>
+                                    <td>Ligue de rugby à 13</td>
+                                    <td>07</td>
+                                </tr>
+                                <tr>
+                                    <td>4<sup>e</sup> étage</td>
+                                    <td>A404</td>
+                                    <td>Ligue de karaté</td>
+                                    <td>01</td>
+                                </tr>
+                                <tr>
+                                    <td>4<sup>e</sup> étage</td>
+                                    <td>A405</td>
+                                    <td>Ligue de hockey</td>
+                                    <td>08</td>
+                                </tr>
+                                <tr>
+                                    <td>4<sup>e</sup> étage</td>
+                                    <td>A408</td>
+                                    <td>Ligue de rugby à 15</td>
+                                    <td>12</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <a class="retour" href="#rubriques">Retour aux rubriques</a>
+                </section>
+
+                <!-- ===== 5. Coordonnées du directeur ===== -->
+                <section id="directeur" class="rubrique">
+                    <h2>Contacter le directeur</h2>
+                    <div class="deux-colonnes">
+                        <div>
+                            <p>
+                                <strong>M. Lucien Sapin</strong> dirige la Maison des Ligues : l'accueil des
+                                structures hébergées, la réservation des salles et les projets informatiques,
+                                comme la visioconférence ou la sécurité du réseau.
+                            </p>
+                            <p>
+                                Pour une demande d'hébergement, une réservation par une structure extérieure ou
+                                une question sur les services, écrivez-lui ou passez à l'accueil, au rez-de-chaussée.
+                            </p>
+                            <p><a class="bouton" href="mailto:direction@m2l-lorraine.fr">direction@m2l-lorraine.fr</a></p>
+                        </div>
+                        <dl class="infos">
+                            <dt>Directeur</dt>
+                            <dd>M. Lucien Sapin</dd>
+                            <dt>Adresse</dt>
+                            <dd>
+                                <address>
+                                    Maison des Ligues de Lorraine<br>
+                                    Administration, bâtiment C<br>
+                                    1 avenue des Ligues, 54000 Nancy
+                                </address>
+                            </dd>
+                            <dt>Courriel</dt>
+                            <dd><a href="mailto:direction@m2l-lorraine.fr">direction@m2l-lorraine.fr</a></dd>
+                        </dl>
+                    </div>
+                    <a class="retour" href="#rubriques">Retour aux rubriques</a>
+                </section>
+
+            </main>
+        </div>
 
         <!-- ===== Pied de page ===== -->
         <footer class="pied">
-            <p>Maison des Ligues de Lorraine &middot; Établissement du Conseil Régional de Lorraine, cogéré avec le CROSL</p>
-            <p><a href="#rubriques">Haut de page</a></p>
+            <div class="pied-interieur">
+                <div>
+                    <h2>Maison des Ligues de Lorraine</h2>
+                    <p>Des espaces et des services pour les ligues sportives régionales. Établissement du Conseil Régional de Lorraine, cogéré avec le CROSL.</p>
+                </div>
+                <div>
+                    <h2>Ligues du 2<sup>e</sup> étage</h2>
+                    <ul>
+                        <li><a href="volley.html">Volley &middot; A201</a></li>
+                        <li><a href="escrime.html">Escrime &middot; A207</a></li>
+                        <li><a href="badminton.html">Badminton &middot; A210</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Contact</h2>
+                    <p><a href="mailto:direction@m2l-lorraine.fr">direction@m2l-lorraine.fr</a></p>
+                    <p>Accueil au rez-de-chaussée</p>
+                </div>
+            </div>
+            <p class="pied-bas">Maison des Ligues de Lorraine &middot; Bâtiment A, 2<sup>e</sup> étage : volley, escrime, badminton</p>
         </footer>
 
     </body>

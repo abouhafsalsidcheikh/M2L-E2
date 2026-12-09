@@ -3,7 +3,7 @@
     Projet  : Site de la M2L (PPE1 WEB-M2L) - Plot 2 : bâtiment A, 2e étage
     Fichier : volley.html - page de la Ligue de Volley (bureau A201, ligue n°10)
     Auteur  : Abouhafs Alsidcheikh
-    Version : 1.0 - 09/12/2026
+    Version : 2.0 - 09/12/2026
     Style   : css/main.css (feuille unique, commune à tout le site)
 -->
 <html lang="fr">
@@ -12,50 +12,57 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="description" content="Ligue de Volley de la Maison des Ligues de Lorraine : histoire, règles, entraîneurs, catégories, entraînements et calendrier des matchs.">
         <title>Ligue de Volley - Maison des Ligues de Lorraine</title>
+        <!-- Polices Barlow (titres et texte) -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&amp;family=Barlow+Condensed:wght@600;700&amp;display=swap">
         <link rel="stylesheet" href="css/main.css">
     </head>
 
-    <!-- La classe "sport-volley" choisit la couleur d'accent de la page dans main.css -->
+    <!-- La classe "sport-volley" donne la couleur d'accent (bleu) de la page -->
     <body class="sport-volley">
 
-        <!-- ===== En-tête : logos, titre et menu du site ===== -->
-        <header class="entete">
-            <div class="entete-contenu">
-                <a class="logo-m2l" href="index.html" title="Retour à l'accueil de la M2L">
-                    <img src="images/logo-m2l.png" alt="Logo de la Maison des Ligues - accueil" width="134" height="91">
+        <a class="lien-evitement" href="#rubriques">Aller au contenu</a>
+
+        <!-- ===== Bandeau : logo de la M2L et menu du site ===== -->
+        <header class="bandeau">
+            <div class="bandeau-interieur">
+                <a class="marque" href="index.html">
+                    <img src="images/logo-m2l.png" alt="Maison des Ligues - accueil" width="267" height="182">
                 </a>
-
-                <div class="entete-titre">
-                    <img class="logo-ligue" src="images/logo-volley.svg" alt="Logo de la Ligue de Volley" width="88" height="88">
-                    <div>
-                        <p class="surtitre">Maison des Ligues de Lorraine</p>
-                        <h1>Ligue de Volley</h1>
-                        <p class="sous-titre">Bureau A201 &middot; Bâtiment A, 2<sup>e</sup> étage</p>
-                    </div>
-                </div>
+                <nav class="menu-site" aria-label="Pages du site">
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="volley.html" aria-current="page">Volley</a></li>
+                        <li><a href="escrime.html">Escrime</a></li>
+                        <li><a href="badminton.html">Badminton</a></li>
+                    </ul>
+                </nav>
             </div>
-
-            <!-- Menu commun à toutes les pages du site -->
-            <nav class="menu-site" aria-label="Pages du site">
-                <ul>
-                    <li><a href="index.html">Accueil M2L</a></li>
-                    <li><a href="volley.html" aria-current="page">Volley</a></li>
-                    <li><a href="escrime.html">Escrime</a></li>
-                    <li><a href="badminton.html">Badminton</a></li>
-                </ul>
-            </nav>
         </header>
 
-        <main class="contenu">
+        <!-- ===== En-tête de la page ===== -->
+        <div class="entete-page">
+            <div class="entete-page-interieur">
+                <div>
+                    <p class="surtitre">Ligue n°10 &middot; Bureau A201 &middot; Bâtiment A, 2<sup>e</sup> étage</p>
+                    <h1>Ligue de Volley</h1>
+                    <p class="chapeau">Du baby-volley aux seniors, la ligue forme et accompagne les joueurs de Lorraine, en loisir comme en compétition.</p>
+                </div>
+                <img class="logo-ligue" src="images/logo-volley.svg" alt="Logo de la Ligue de Volley" width="120" height="120">
+            </div>
+        </div>
 
-            <!-- ===== Liste des rubriques (chaque lien mène à une ancre de la page) ===== -->
+        <div class="page">
+
+            <!-- ===== Liste des rubriques (liens vers les ancres de la page) ===== -->
             <nav id="rubriques" class="rubriques" aria-label="Rubriques de la page">
                 <h2>Rubriques</h2>
                 <ol>
-                    <li><a href="#historique">Historique du sport</a></li>
-                    <li><a href="#regles">Règles du sport</a></li>
-                    <li><a href="#entraineurs">Les entraîneurs</a></li>
-                    <li><a href="#categories">Les catégories</a></li>
+                    <li><a href="#historique">Historique</a></li>
+                    <li><a href="#regles">Règles du jeu</a></li>
+                    <li><a href="#entraineurs">Entraîneurs</a></li>
+                    <li><a href="#categories">Catégories</a></li>
                     <li><a href="#lieu">Lieu d'entraînement</a></li>
                     <li><a href="#jours">Jours d'entraînement</a></li>
                     <li><a href="#calendrier">Calendrier des matchs</a></li>
@@ -64,242 +71,283 @@
                 </ol>
             </nav>
 
-            <!-- ===== 1. Historique ===== -->
-            <section id="historique" class="rubrique">
-                <h2>Historique du sport</h2>
-                <p>
-                    Le volley-ball est inventé en <strong>1895</strong> aux États-Unis par
-                    <strong>William G. Morgan</strong>, professeur d'éducation physique au YMCA de
-                    Holyoke (Massachusetts). Il cherche un jeu moins brutal que le basket-ball et
-                    l'appelle d'abord la <em>« mintonette »</em>. Le nom <em>volley-ball</em>
-                    s'impose dès l'année suivante, car le ballon se joue « à la volée », sans toucher le sol.
-                </p>
-                <ul class="frise">
-                    <li><span class="annee">1895</span> Invention du jeu par William G. Morgan.</li>
-                    <li><span class="annee">1917</span> Le volley arrive en France avec les soldats américains.</li>
-                    <li><span class="annee">1936</span> Création de la Fédération française de volley-ball (FFVB).</li>
-                    <li><span class="annee">1947</span> Fondation de la Fédération internationale (FIVB) à Paris.</li>
-                    <li><span class="annee">1964</span> Le volley devient sport olympique aux Jeux de Tokyo.</li>
-                    <li><span class="annee">1996</span> Le beach-volley entre à son tour aux Jeux olympiques.</li>
-                    <li><span class="annee">2024</span> L'équipe de France masculine est de nouveau championne olympique, à Paris, après son titre de Tokyo.</li>
-                </ul>
-                <a class="retour" href="#rubriques">Retour aux rubriques</a>
-            </section>
+            <main class="contenu">
 
-            <!-- ===== 2. Règles ===== -->
-            <section id="regles" class="rubrique">
-                <h2>Règles du sport</h2>
-                <div class="deux-colonnes">
-                    <ul class="liste-puces">
-                        <li>Deux équipes de <strong>6 joueurs</strong> s'affrontent de chaque côté d'un filet.</li>
-                        <li>Le terrain mesure <strong>18 m sur 9 m</strong>. Le filet est à <strong>2,43 m</strong> chez les hommes et à <strong>2,24 m</strong> chez les femmes.</li>
-                        <li>Chaque équipe a droit à <strong>3 touches</strong> au maximum pour renvoyer le ballon. Un joueur ne peut pas toucher le ballon deux fois de suite.</li>
-                        <li>Chaque échange rapporte un point : le ballon qui tombe au sol, sort du terrain ou est mal joué donne le point à l'adversaire.</li>
-                        <li>Un set se gagne à <strong>25 points</strong> avec 2 points d'écart. Le match se joue en <strong>3 sets gagnants</strong>, le 5<sup>e</sup> set éventuel se jouant en 15 points.</li>
-                        <li>Quand une équipe reprend le service, ses joueurs tournent d'une position dans le sens des aiguilles d'une montre : c'est la <strong>rotation</strong>.</li>
-                        <li>Le <strong>libéro</strong>, au maillot d'une couleur différente, est un spécialiste de la défense : il ne peut pas attaquer au-dessus du filet.</li>
+                <!-- ===== 1. Historique ===== -->
+                <section id="historique" class="rubrique">
+                    <h2>Historique</h2>
+                    <p>
+                        Le volley-ball est inventé en <strong>1895</strong> aux États-Unis par
+                        <strong>William G. Morgan</strong>, professeur d'éducation physique au YMCA de
+                        Holyoke (Massachusetts). Il cherche un jeu moins brutal que le basket-ball et
+                        l'appelle d'abord la <em>« mintonette »</em>. Le nom <em>volley-ball</em>
+                        s'impose dès l'année suivante, car le ballon se joue « à la volée », sans toucher le sol.
+                    </p>
+                    <ul class="frise">
+                        <li><span class="annee">1895</span> Invention du jeu par William G. Morgan.</li>
+                        <li><span class="annee">1917</span> Le volley arrive en France avec les soldats américains.</li>
+                        <li><span class="annee">1936</span> Création de la Fédération française de volley-ball (FFVB).</li>
+                        <li><span class="annee">1947</span> Fondation de la Fédération internationale (FIVB) à Paris.</li>
+                        <li><span class="annee">1964</span> Le volley devient sport olympique aux Jeux de Tokyo.</li>
+                        <li><span class="annee">1996</span> Le beach-volley entre à son tour aux Jeux olympiques.</li>
+                        <li><span class="annee">2024</span> L'équipe de France masculine est de nouveau championne olympique, à Paris, après son titre de Tokyo.</li>
                     </ul>
-                    <figure class="illustration">
-                        <img src="images/terrain-volley.svg" alt="Schéma d'un terrain de volley de 18 m sur 9 m, coupé par le filet, avec une ligne d'attaque à 3 m de chaque côté" width="440" height="260">
-                        <figcaption>Le terrain vu de dessus, avec la zone avant de 3 m de chaque côté du filet.</figcaption>
-                    </figure>
-                </div>
-                <a class="retour" href="#rubriques">Retour aux rubriques</a>
-            </section>
+                    <a class="retour" href="#rubriques">Retour aux rubriques</a>
+                </section>
 
-            <!-- ===== 3. Entraîneurs ===== -->
-            <section id="entraineurs" class="rubrique">
-                <h2>Les entraîneurs</h2>
-                <div class="cartes">
-                    <article class="carte">
-                        <h3>Julie Marchal</h3>
-                        <p class="role">Entraîneuse principale &middot; Seniors</p>
-                        <p>Ancienne joueuse de Nationale 1, diplômée du DEJEPS volley-ball. Elle dirige l'équipe première et coordonne l'ensemble des entraîneurs.</p>
-                    </article>
-                    <article class="carte">
-                        <h3>Karim Benali</h3>
-                        <p class="role">Entraîneur &middot; M15 et M18</p>
-                        <p>Titulaire du BPJEPS, il prépare les jeunes aux compétitions régionales et accompagne les meilleurs vers les sélections.</p>
-                    </article>
-                    <article class="carte">
-                        <h3>Thomas Weber</h3>
-                        <p class="role">Responsable de l'école de volley &middot; M7 à M13</p>
-                        <p>Il fait découvrir le volley aux plus jeunes par le jeu, en petits effectifs (2 contre 2, 3 contre 3).</p>
-                    </article>
-                </div>
-                <a class="retour" href="#rubriques">Retour aux rubriques</a>
-            </section>
+                <!-- ===== 2. Règles ===== -->
+                <section id="regles" class="rubrique">
+                    <h2>Règles du jeu</h2>
+                    <div class="deux-colonnes">
+                        <ul class="liste-puces">
+                            <li>Deux équipes de <strong>6 joueurs</strong> s'affrontent de chaque côté d'un filet.</li>
+                            <li>Le terrain mesure <strong>18 m sur 9 m</strong>. Le filet est à <strong>2,43 m</strong> chez les hommes et à <strong>2,24 m</strong> chez les femmes.</li>
+                            <li>Chaque équipe a droit à <strong>3 touches</strong> au maximum pour renvoyer le ballon. Un joueur ne peut pas toucher le ballon deux fois de suite.</li>
+                            <li>Chaque échange rapporte un point : le ballon qui tombe au sol, sort du terrain ou est mal joué donne le point à l'adversaire.</li>
+                            <li>Un set se gagne à <strong>25 points</strong> avec 2 points d'écart. Le match se joue en <strong>3 sets gagnants</strong> ; le 5<sup>e</sup> set éventuel se joue en 15 points.</li>
+                            <li>Quand une équipe reprend le service, ses joueurs tournent d'une position dans le sens des aiguilles d'une montre : c'est la <strong>rotation</strong>.</li>
+                            <li>Le <strong>libéro</strong>, au maillot d'une couleur différente, est un spécialiste de la défense : il ne peut pas attaquer au-dessus du filet.</li>
+                        </ul>
+                        <figure class="illustration">
+                            <img src="images/terrain-volley.svg" alt="Schéma d'un terrain de volley de 18 m sur 9 m, coupé par le filet, avec une ligne d'attaque à 3 m de chaque côté" width="440" height="260">
+                            <figcaption>Le terrain vu de dessus : la zone avant mesure 3 m de chaque côté du filet.</figcaption>
+                        </figure>
+                    </div>
+                    <a class="retour" href="#rubriques">Retour aux rubriques</a>
+                </section>
 
-            <!-- ===== 4. Catégories ===== -->
-            <section id="categories" class="rubrique">
-                <h2>Les catégories</h2>
-                <p>Les joueurs sont répartis par âge, selon les catégories de la Fédération française de volley.</p>
-                <ul class="etiquettes">
-                    <li>M7 <small>Baby-volley</small></li>
-                    <li>M9 <small>Moins de 9 ans</small></li>
-                    <li>M11 <small>Moins de 11 ans</small></li>
-                    <li>M13 <small>Moins de 13 ans</small></li>
-                    <li>M15 <small>Moins de 15 ans</small></li>
-                    <li>M18 <small>Moins de 18 ans</small></li>
-                    <li>M21 <small>Moins de 21 ans</small></li>
-                    <li>Seniors <small>21 ans et plus</small></li>
-                    <li>Loisir <small>Sans compétition</small></li>
-                </ul>
-                <a class="retour" href="#rubriques">Retour aux rubriques</a>
-            </section>
+                <!-- ===== 3. Entraîneurs ===== -->
+                <section id="entraineurs" class="rubrique">
+                    <h2>Entraîneurs</h2>
+                    <div class="cartes">
+                        <article class="carte">
+                            <span class="avatar" aria-hidden="true">JM</span>
+                            <h3>Julie Marchal</h3>
+                            <p class="role">Entraîneuse principale &middot; Seniors</p>
+                            <p>Ancienne joueuse de Nationale 1, diplômée du DEJEPS volley-ball. Elle dirige l'équipe première et coordonne l'ensemble des entraîneurs.</p>
+                        </article>
+                        <article class="carte">
+                            <span class="avatar" aria-hidden="true">KB</span>
+                            <h3>Karim Benali</h3>
+                            <p class="role">Entraîneur &middot; M15 et M18</p>
+                            <p>Titulaire du BPJEPS, il prépare les jeunes aux compétitions régionales et accompagne les meilleurs vers les sélections.</p>
+                        </article>
+                        <article class="carte">
+                            <span class="avatar" aria-hidden="true">TW</span>
+                            <h3>Thomas Weber</h3>
+                            <p class="role">École de volley &middot; M7 à M13</p>
+                            <p>Il fait découvrir le volley aux plus jeunes par le jeu, en petits effectifs (2 contre 2, 3 contre 3).</p>
+                        </article>
+                    </div>
+                    <a class="retour" href="#rubriques">Retour aux rubriques</a>
+                </section>
 
-            <!-- ===== 5. Lieu d'entraînement ===== -->
-            <section id="lieu" class="rubrique">
-                <h2>Lieu d'entraînement</h2>
-                <address class="adresse">
-                    <strong>Complexe sportif de la Ligue</strong><br>
-                    12 avenue des Sports<br>
-                    54000 Nancy
-                </address>
-                <p>Le gymnase dispose de deux terrains de volley, de vestiaires et d'une tribune de 300 places. Il est accessible en tramway (arrêt « Stade »).</p>
-                <a class="retour" href="#rubriques">Retour aux rubriques</a>
-            </section>
+                <!-- ===== 4. Catégories ===== -->
+                <section id="categories" class="rubrique">
+                    <h2>Catégories</h2>
+                    <p>Les joueurs sont répartis par âge, selon les catégories de la Fédération française de volley.</p>
+                    <ul class="etiquettes">
+                        <li>M7 <small>Baby-volley</small></li>
+                        <li>M9 <small>Moins de 9 ans</small></li>
+                        <li>M11 <small>Moins de 11 ans</small></li>
+                        <li>M13 <small>Moins de 13 ans</small></li>
+                        <li>M15 <small>Moins de 15 ans</small></li>
+                        <li>M18 <small>Moins de 18 ans</small></li>
+                        <li>M21 <small>Moins de 21 ans</small></li>
+                        <li>Seniors <small>21 ans et plus</small></li>
+                        <li>Loisir <small>Sans compétition</small></li>
+                    </ul>
+                    <a class="retour" href="#rubriques">Retour aux rubriques</a>
+                </section>
 
-            <!-- ===== 6. Jours d'entraînement ===== -->
-            <section id="jours" class="rubrique">
-                <h2>Jours d'entraînement</h2>
-                <table class="tableau">
-                    <caption>Créneaux d'entraînement de la saison 2026-2027</caption>
-                    <thead>
-                        <tr>
-                            <th scope="col">Catégorie</th>
-                            <th scope="col">Jour</th>
-                            <th scope="col">Horaire</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>M7 à M11</td>
-                            <td>Mercredi</td>
-                            <td>14 h 00 - 15 h 30</td>
-                        </tr>
-                        <tr>
-                            <td>M13</td>
-                            <td>Mercredi</td>
-                            <td>15 h 30 - 17 h 00</td>
-                        </tr>
-                        <tr>
-                            <td>M15 et M18</td>
-                            <td>Mardi et jeudi</td>
-                            <td>18 h 00 - 19 h 30</td>
-                        </tr>
-                        <tr>
-                            <td>Seniors</td>
-                            <td>Lundi et jeudi</td>
-                            <td>20 h 00 - 22 h 00</td>
-                        </tr>
-                        <tr>
-                            <td>Loisir</td>
-                            <td>Vendredi</td>
-                            <td>19 h 30 - 21 h 30</td>
-                        </tr>
-                    </tbody>
-                </table>
-                <a class="retour" href="#rubriques">Retour aux rubriques</a>
-            </section>
+                <!-- ===== 5. Lieu d'entraînement ===== -->
+                <section id="lieu" class="rubrique">
+                    <h2>Lieu d'entraînement</h2>
+                    <div class="deux-colonnes">
+                        <div>
+                            <address class="adresse">
+                                <strong>Complexe sportif de la Ligue</strong><br>
+                                12 avenue des Sports<br>
+                                54000 Nancy
+                            </address>
+                            <p>Le gymnase dispose de deux terrains de volley, de vestiaires et d'une tribune de 300 places.</p>
+                        </div>
+                        <dl class="infos">
+                            <dt>Accès</dt>
+                            <dd>Tramway, arrêt « Stade »</dd>
+                            <dt>Équipements</dt>
+                            <dd>2 terrains, vestiaires, tribune</dd>
+                            <dt>Bureau de la ligue</dt>
+                            <dd>A201, bâtiment A de la M2L</dd>
+                        </dl>
+                    </div>
+                    <a class="retour" href="#rubriques">Retour aux rubriques</a>
+                </section>
 
-            <!-- ===== 7. Calendrier des matchs ===== -->
-            <section id="calendrier" class="rubrique">
-                <h2>Calendrier des matchs</h2>
-                <table class="tableau">
-                    <caption>Matchs de l'équipe Seniors - phase retour 2027</caption>
-                    <thead>
-                        <tr>
-                            <th scope="col">Date</th>
-                            <th scope="col">Heure</th>
-                            <th scope="col">Rencontre</th>
-                            <th scope="col">Lieu</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>Samedi 9 janvier</td>
-                            <td>20 h 00</td>
-                            <td>M2L Volley - Metz</td>
-                            <td>Domicile</td>
-                        </tr>
-                        <tr>
-                            <td>Samedi 23 janvier</td>
-                            <td>18 h 00</td>
-                            <td>Épinal - M2L Volley</td>
-                            <td>Extérieur</td>
-                        </tr>
-                        <tr>
-                            <td>Samedi 6 février</td>
-                            <td>20 h 00</td>
-                            <td>M2L Volley - Thionville</td>
-                            <td>Domicile</td>
-                        </tr>
-                        <tr>
-                            <td>Samedi 20 février</td>
-                            <td>19 h 00</td>
-                            <td>Bar-le-Duc - M2L Volley</td>
-                            <td>Extérieur</td>
-                        </tr>
-                        <tr>
-                            <td>Samedi 6 mars</td>
-                            <td>20 h 00</td>
-                            <td>M2L Volley - Lunéville</td>
-                            <td>Domicile</td>
-                        </tr>
-                        <tr>
-                            <td>Samedi 20 mars</td>
-                            <td>18 h 30</td>
-                            <td>Verdun - M2L Volley</td>
-                            <td>Extérieur</td>
-                        </tr>
-                    </tbody>
-                </table>
-                <a class="retour" href="#rubriques">Retour aux rubriques</a>
-            </section>
+                <!-- ===== 6. Jours d'entraînement ===== -->
+                <section id="jours" class="rubrique">
+                    <h2>Jours d'entraînement</h2>
+                    <div class="defilement">
+                        <table class="tableau">
+                            <caption>Créneaux de la saison 2026-2027</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Catégorie</th>
+                                    <th scope="col">Jour</th>
+                                    <th scope="col">Horaire</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>M7 à M11</td>
+                                    <td>Mercredi</td>
+                                    <td>14&nbsp;h&nbsp;00 - 15&nbsp;h&nbsp;30</td>
+                                </tr>
+                                <tr>
+                                    <td>M13</td>
+                                    <td>Mercredi</td>
+                                    <td>15&nbsp;h&nbsp;30 - 17&nbsp;h&nbsp;00</td>
+                                </tr>
+                                <tr>
+                                    <td>M15 et M18</td>
+                                    <td>Mardi et jeudi</td>
+                                    <td>18&nbsp;h&nbsp;00 - 19&nbsp;h&nbsp;30</td>
+                                </tr>
+                                <tr>
+                                    <td>Seniors</td>
+                                    <td>Lundi et jeudi</td>
+                                    <td>20&nbsp;h&nbsp;00 - 22&nbsp;h&nbsp;00</td>
+                                </tr>
+                                <tr>
+                                    <td>Loisir</td>
+                                    <td>Vendredi</td>
+                                    <td>19&nbsp;h&nbsp;30 - 21&nbsp;h&nbsp;30</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <a class="retour" href="#rubriques">Retour aux rubriques</a>
+                </section>
 
-            <!-- ===== 8. Vidéos (liens externes, ouverts dans un nouvel onglet) ===== -->
-            <section id="videos" class="rubrique">
-                <h2>Vidéos</h2>
-                <p>Pour se faire une idée du jeu, voici quelques vidéos :</p>
-                <ul class="liens-videos">
-                    <li>
-                        <a href="https://www.youtube.com/results?search_query=r%C3%A8gles+du+volley-ball+expliqu%C3%A9es" target="_blank" rel="noopener">Les règles du volley-ball expliquées</a>
-                        <small>YouTube</small>
-                    </li>
-                    <li>
-                        <a href="https://www.youtube.com/results?search_query=finale+volley+JO+Paris+2024+France+Pologne" target="_blank" rel="noopener">La finale olympique de Paris 2024 : France - Pologne</a>
-                        <small>YouTube</small>
-                    </li>
-                    <li>
-                        <a href="https://www.youtube.com/@volleyballworld" target="_blank" rel="noopener">La chaîne officielle Volleyball World</a>
-                        <small>YouTube</small>
-                    </li>
-                    <li>
-                        <a href="https://www.ffvolley.org" target="_blank" rel="noopener">Le site de la Fédération française de volley</a>
-                        <small>ffvolley.org</small>
-                    </li>
-                </ul>
-                <a class="retour" href="#rubriques">Retour aux rubriques</a>
-            </section>
+                <!-- ===== 7. Calendrier des matchs ===== -->
+                <section id="calendrier" class="rubrique">
+                    <h2>Calendrier des matchs</h2>
+                    <div class="defilement">
+                        <table class="tableau">
+                            <caption>Équipe Seniors &middot; phase retour 2027</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Date</th>
+                                    <th scope="col">Heure</th>
+                                    <th scope="col">Rencontre</th>
+                                    <th scope="col">Lieu</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Samedi 9 janvier</td>
+                                    <td>20&nbsp;h&nbsp;00</td>
+                                    <td>M2L Volley - Metz</td>
+                                    <td>Domicile</td>
+                                </tr>
+                                <tr>
+                                    <td>Samedi 23 janvier</td>
+                                    <td>18&nbsp;h&nbsp;00</td>
+                                    <td>Épinal - M2L Volley</td>
+                                    <td>Extérieur</td>
+                                </tr>
+                                <tr>
+                                    <td>Samedi 6 février</td>
+                                    <td>20&nbsp;h&nbsp;00</td>
+                                    <td>M2L Volley - Thionville</td>
+                                    <td>Domicile</td>
+                                </tr>
+                                <tr>
+                                    <td>Samedi 20 février</td>
+                                    <td>19&nbsp;h&nbsp;00</td>
+                                    <td>Bar-le-Duc - M2L Volley</td>
+                                    <td>Extérieur</td>
+                                </tr>
+                                <tr>
+                                    <td>Samedi 6 mars</td>
+                                    <td>20&nbsp;h&nbsp;00</td>
+                                    <td>M2L Volley - Lunéville</td>
+                                    <td>Domicile</td>
+                                </tr>
+                                <tr>
+                                    <td>Samedi 20 mars</td>
+                                    <td>18&nbsp;h&nbsp;30</td>
+                                    <td>Verdun - M2L Volley</td>
+                                    <td>Extérieur</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <a class="retour" href="#rubriques">Retour aux rubriques</a>
+                </section>
 
-            <!-- ===== 9. Contact ===== -->
-            <section id="contact" class="rubrique">
-                <h2>Contact</h2>
-                <p>Pour une inscription, un essai gratuit ou toute question, écrivez-nous :</p>
-                <p class="contact-mail">
-                    <a href="mailto:ligue.volley@m2l-lorraine.fr">ligue.volley@m2l-lorraine.fr</a>
-                </p>
-                <p>Vous pouvez aussi passer au bureau <strong>A201</strong> (bâtiment A, 2<sup>e</sup> étage de la Maison des Ligues).</p>
-                <a class="retour" href="#rubriques">Retour aux rubriques</a>
-            </section>
+                <!-- ===== 8. Vidéos (liens externes, ouverts dans un nouvel onglet) ===== -->
+                <section id="videos" class="rubrique">
+                    <h2>Vidéos</h2>
+                    <p>Pour se faire une idée du jeu :</p>
+                    <ul class="liens-videos">
+                        <li>
+                            <a href="https://www.youtube.com/results?search_query=r%C3%A8gles+du+volley-ball+expliqu%C3%A9es" target="_blank" rel="noopener">
+                                <span>Les règles du volley-ball expliquées <small>YouTube</small></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.youtube.com/results?search_query=finale+volley+JO+Paris+2024+France+Pologne" target="_blank" rel="noopener">
+                                <span>Finale olympique Paris 2024 : France - Pologne <small>YouTube</small></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.youtube.com/@volleyballworld" target="_blank" rel="noopener">
+                                <span>Chaîne officielle Volleyball World <small>YouTube</small></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.ffvolley.org" target="_blank" rel="noopener">
+                                <span>Fédération française de volley <small>ffvolley.org</small></span>
+                            </a>
+                        </li>
+                    </ul>
+                    <a class="retour" href="#rubriques">Retour aux rubriques</a>
+                </section>
 
-        </main>
+                <!-- ===== 9. Contact ===== -->
+                <section id="contact" class="rubrique">
+                    <h2>Contact</h2>
+                    <p>Pour une inscription, un essai gratuit ou toute question, écrivez-nous ou passez au bureau <strong>A201</strong> (bâtiment A, 2<sup>e</sup> étage de la Maison des Ligues).</p>
+                    <p><a class="bouton" href="mailto:ligue.volley@m2l-lorraine.fr">ligue.volley@m2l-lorraine.fr</a></p>
+                    <a class="retour" href="#rubriques">Retour aux rubriques</a>
+                </section>
+
+            </main>
+        </div>
 
         <!-- ===== Pied de page ===== -->
         <footer class="pied">
-            <p>Ligue de Volley (ligue n°10) &middot; Maison des Ligues de Lorraine &middot; Bâtiment A, bureau A201</p>
-            <p><a href="index.html">Retour à l'accueil de la M2L</a></p>
+            <div class="pied-interieur">
+                <div>
+                    <h2>Maison des Ligues de Lorraine</h2>
+                    <p>Des espaces et des services pour les ligues sportives régionales. Établissement du Conseil Régional de Lorraine, cogéré avec le CROSL.</p>
+                </div>
+                <div>
+                    <h2>Ligues du 2<sup>e</sup> étage</h2>
+                    <ul>
+                        <li><a href="volley.html">Volley &middot; A201</a></li>
+                        <li><a href="escrime.html">Escrime &middot; A207</a></li>
+                        <li><a href="badminton.html">Badminton &middot; A210</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Contact</h2>
+                    <p><a href="mailto:ligue.volley@m2l-lorraine.fr">ligue.volley@m2l-lorraine.fr</a></p>
+                    <p>Bureau A201, bâtiment A</p>
+                </div>
+            </div>
+            <p class="pied-bas">Ligue de Volley (ligue n°10) &middot; <a href="index.html">Accueil de la M2L</a></p>
         </footer>
 
     </body>
