@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<!--
+    Projet  : Site de la M2L (PPE1 WEB-M2L) - Plot 2 : bâtiment A, 2e étage
+    Fichier : badminton.html - page de la Ligue de Badminton (bureau A210, ligue n°02)
+    Auteur  : Adam Chiboub
+    Version : 2.0 - 09/12/2026
+    Style   : css/main.css (feuille unique, commune à tout le site)
+-->
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Ligue de Badminton de la Maison des Ligues de Lorraine : histoire, règles, entraîneurs, catégories, entraînements et calendrier des matchs.">
+        <title>Ligue de Badminton - Maison des Ligues de Lorraine</title>
+        <!-- Polices Barlow (titres et texte) -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&amp;family=Barlow+Condensed:wght@600;700&amp;display=swap">
+        <link rel="stylesheet" href="css/main.css">
+    </head>
+
+    <!-- La classe "sport-badminton" donne la couleur d'accent (vert) de la page -->
+    <body class="sport-badminton">
+
+        <a class="lien-evitement" href="#rubriques">Aller au contenu</a>
+
+        <!-- ===== Bandeau : logo de la M2L et menu du site ===== -->
+        <header class="bandeau">
+            <div class="bandeau-interieur">
+                <a class="marque" href="index.html">
+                    <img src="images/logo-m2l.png" alt="Maison des Ligues - accueil" width="267" height="182">
+                </a>
+                <nav class="menu-site" aria-label="Pages du site">
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="volley.html">Volley</a></li>
+                        <li><a href="badminton.html" aria-current="page">Badminton</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- ===== En-tête de la page ===== -->
+        <div class="entete-page">
+            <div class="entete-page-interieur">
+                <div>
+                    <p class="surtitre">Ligue n°02 &middot; Bureau A210 &middot; Bâtiment A, 2<sup>e</sup> étage</p>
+                    <h1>Ligue de Badminton</h1>
+                    <p class="chapeau">Du Minibad aux vétérans, la ligue fait découvrir le badminton et accompagne les joueurs de Lorraine, en loisir comme en compétition.</p>
+                </div>
+                <img class="logo-ligue" src="images/logo-badminton.svg" alt="Logo de la Ligue de Badminton" width="120" height="120">
+            </div>
+        </div>
+
+        <div class="page">
+
+            <!-- ===== Liste des rubriques (liens vers les ancres de la page) ===== -->
+            <nav id="rubriques" class="rubriques" aria-label="Rubriques de la page">
+                <h2>Rubriques</h2>
+                <ol>
+                    <li><a href="#historique">Historique</a></li>
+                    <li><a href="#regles">Règles du jeu</a></li>
+                    <li><a href="#entraineurs">Entraîneurs</a></li>
+                    <li><a href="#categories">Catégories</a></li>
+                    <li><a href="#lieu">Lieu d'entraînement</a></li>
+                    <li><a href="#jours">Jours d'entraînement</a></li>
+                    <li><a href="#calendrier">Calendrier des matchs</a></li>
+                    <li><a href="#videos">Vidéos</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ol>
+            </nav>
+
+            <main class="contenu">
+
+                <!-- ===== 1. Historique ===== -->
+                <section id="historique" class="rubrique">
+                    <h2>Historique</h2>
+                    <p>
+                        Le badminton descend de très anciens jeux de volant pratiqués en Asie et en Europe.
+                        Sa forme moderne se développe en <strong>Inde</strong> au XIX<sup>e</sup> siècle sous le nom de
+                        <em>« Poona »</em>, puis des officiers britanniques le rapportent en Angleterre. Il doit son nom à
+                        <strong>Badminton House</strong>, la propriété du duc de Beaufort, où l'on jouait vers 1873.
+                    </p>
+                    <ul class="frise">
+                        <li><span class="annee">1873</span> Le jeu est pratiqué à Badminton House, en Angleterre.</li>
+                        <li><span class="annee">1934</span> Création de la Fédération internationale de badminton.</li>
+                        <li><span class="annee">1992</span> Le badminton devient sport olympique aux Jeux de Barcelone.</li>
+                    </ul>
+                    <a class="retour" href="#rubriques">Retour aux rubriques</a>
+                </section>
+
+                <!-- ===== 2. Règles ===== -->
+                <section id="regles" class="rubrique">
+                    <h2>Règles du jeu</h2>
+                    <ul class="liste-puces">
+                        <li>Le badminton se joue en <strong>simple</strong> (1 contre 1) ou en <strong>double</strong> (2 contre 2, double mixte compris).</li>
+                        <li>Le terrain mesure <strong>13,40 m sur 6,10 m</strong>.</li>
+                        <li>Le filet est à <strong>1,55 m</strong> de hauteur aux poteaux et à <strong>1,524 m</strong> au centre.</li>
+                        <li>Un match se joue en <strong>2 sets gagnants</strong> de 21 points.</li>
+                        <li>Chaque échange rapporte un point, quel que soit le joueur qui sert.</li>
+                        <li>À 20-20, il faut <strong>2 points d'écart</strong> pour gagner le set, dans la limite de 30 points.</li>
+                        <li>Le service se fait en diagonale, par le bas : le volant doit être frappé à moins de <strong>1,15 m</strong> du sol.</li>
+                        <li>Le volant ne doit pas toucher le sol : s'il tombe dans le camp adverse, le point est gagné.</li>
+                    </ul>
+                    <a class="retour" href="#rubriques">Retour aux rubriques</a>
+                </section>
+
+                <!-- ===== 3. Entraîneurs ===== -->
+                <section id="entraineurs" class="rubrique">
+                    <h2>Entraîneurs</h2>
+                    <div class="cartes">
+                        <article class="carte">
+                            <span class="avatar" aria-hidden="true">CL</span>
+                            <h3>Claire Lemoine</h3>
+                            <p class="role">Entraîneuse principale &middot; Seniors</p>
+                            <p>Ancienne joueuse de Nationale 2, diplômée du DEJEPS badminton. Elle dirige l'équipe première et coordonne l'ensemble des entraîneurs.</p>
+                        </article>
+                        <article class="carte">
+                            <span class="avatar" aria-hidden="true">NH</span>
+                            <h3>Nicolas Hartmann</h3>
+                            <p class="role">Entraîneur &middot; Minimes à Juniors</p>
+                            <p>Titulaire du BPJEPS, il prépare les jeunes aux compétitions régionales et accompagne les meilleurs vers les sélections.</p>
+                        </article>
+                        <article class="carte">
+                            <span class="avatar" aria-hidden="true">SB</span>
+                            <h3>Sofia Belkacem</h3>
+                            <p class="role">École de badminton &middot; Minibad à Benjamins</p>
+                            <p>Elle fait découvrir le badminton aux plus jeunes par le jeu, avec du matériel adapté à leur taille.</p>
+                        </article>
+                    </div>
+                    <a class="retour" href="#rubriques">Retour aux rubriques</a>
+                </section>
+
+                <!-- ===== 4. Catégories ===== -->
+                <section id="categories" class="rubrique">
+                    <h2>Catégories</h2>
+                    <p>Les joueurs sont répartis par âge :</p>
+                    <ul class="etiquettes">
+                        <li>Minibad <small>Moins de 9 ans</small></li>
+                        <li>Poussins <small>9-10 ans</small></li>
+                        <li>Benjamins <small>11-12 ans</small></li>
+                        <li>Minimes <small>13-14 ans</small></li>
+                        <li>Cadets <small>15-16 ans</small></li>
+                        <li>Juniors <small>17-18 ans</small></li>
+                        <li>Seniors <small>19-34 ans</small></li>
+                        <li>Vétérans <small>35 ans et plus</small></li>
+                    </ul>
+                    <a class="retour" href="#rubriques">Retour aux rubriques</a>
+                </section>
+
+                <!-- ===== 5. Lieu d'entraînement ===== -->
+                <section id="lieu" class="rubrique">
+                    <h2>Lieu d'entraînement</h2>
+                    <div class="deux-colonnes">
+                        <div>
+                            <address class="adresse">
+                                <strong>Gymnase Clémenceau</strong><br>
+                                54 boulevard Georges Clemenceau<br>
+                                54000 Nancy
+                            </address>
+                            <p>La salle multisports accueille les entraînements de la ligue, aux jours et horaires indiqués dans la rubrique suivante.</p>
+                        </div>
+                        <dl class="infos">
+                            <dt>Type de salle</dt>
+                            <dd>Salle multisports</dd>
+                            <dt>Matériel</dt>
+                            <dd>Raquettes de prêt pour les débutants</dd>
+                            <dt>Bureau de la ligue</dt>
+                            <dd>A210, bâtiment A de la M2L</dd>
+                        </dl>
+                    </div>
+                    <a class="retour" href="#rubriques">Retour aux rubriques</a>
+                </section>
+
+                <!-- ===== 6. Jours d'entraînement ===== -->
+                <section id="jours" class="rubrique">
+                    <h2>Jours d'entraînement</h2>
+                    <div class="defilement">
+                        <table class="tableau">
+                            <caption>Créneaux de la saison 2026-2027</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Catégorie</th>
+                                    <th scope="col">Jour</th>
+                                    <th scope="col">Horaire</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Minibad à Benjamins</td>
+                                    <td>Mercredi</td>
+                                    <td>14&nbsp;h&nbsp;00 - 15&nbsp;h&nbsp;30</td>
+                                </tr>
+                                <tr>
+                                    <td>Minimes à Juniors</td>
+                                    <td>Mardi</td>
+                                    <td>18&nbsp;h&nbsp;00 - 20&nbsp;h&nbsp;00</td>
+                                </tr>
+                                <tr>
+                                    <td>Seniors</td>
+                                    <td>Jeudi</td>
+                                    <td>19&nbsp;h&nbsp;00 - 21&nbsp;h&nbsp;30</td>
+                                </tr>
+                                <tr>
+                                    <td>Loisir et vétérans</td>
+                                    <td>Samedi</td>
+                                    <td>10&nbsp;h&nbsp;00 - 12&nbsp;h&nbsp;00</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <a class="retour" href="#rubriques">Retour aux rubriques</a>
+                </section>
+
+                <!-- ===== 7. Calendrier des matchs ===== -->
+                <section id="calendrier" class="rubrique">
+                    <h2>Calendrier des matchs</h2>
+                    <div class="defilement">
+                        <table class="tableau">
+                            <caption>Équipe Seniors &middot; phase retour 2027</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Date</th>
+                                    <th scope="col">Heure</th>
+                                    <th scope="col">Rencontre</th>
+                                    <th scope="col">Lieu</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Dimanche 10 janvier</td>
+                                    <td>14&nbsp;h&nbsp;00</td>
+                                    <td>M2L Badminton - Metz</td>
+                                    <td>Domicile</td>
+                                </tr>
+                                <tr>
+                                    <td>Dimanche 24 janvier</td>
+                                    <td>14&nbsp;h&nbsp;00</td>
+                                    <td>Épinal - M2L Badminton</td>
+                                    <td>Extérieur</td>
+                                </tr>
+                                <tr>
+                                    <td>Dimanche 7 février</td>
+                                    <td>15&nbsp;h&nbsp;00</td>
+                                    <td>M2L Badminton - Thionville</td>
+                                    <td>Domicile</td>
+                                </tr>
+                                <tr>
+                                    <td>Dimanche 7 mars</td>
+                                    <td>14&nbsp;h&nbsp;30</td>
+                                    <td>Lunéville - M2L Badminton</td>
+                                    <td>Extérieur</td>
+                                </tr>
+                                <tr>
+                                    <td>Dimanche 21 mars</td>
+                                    <td>14&nbsp;h&nbsp;00</td>
+                                    <td>M2L Badminton - Verdun</td>
+                                    <td>Domicile</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <a class="retour" href="#rubriques">Retour aux rubriques</a>
+                </section>
+
+                <!-- ===== 8. Vidéos (liens externes, ouverts dans un nouvel onglet) ===== -->
+                <section id="videos" class="rubrique">
+                    <h2>Vidéos</h2>
+                    <p>Pour se faire une idée du jeu :</p>
+                    <ul class="liens-videos">
+                        <li>
+                            <a href="https://www.youtube.com/results?search_query=r%C3%A8gles+du+badminton+expliqu%C3%A9es" target="_blank" rel="noopener">
+                                <span>Les règles du badminton expliquées <small>YouTube</small></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.youtube.com/results?search_query=badminton+plus+beaux+%C3%A9changes" target="_blank" rel="noopener">
+                                <span>Les plus beaux échanges de badminton <small>YouTube</small></span>
+                            </a>
+                        </li>
+                    </ul>
+                    <a class="retour" href="#rubriques">Retour aux rubriques</a>
+                </section>
+
+                <!-- ===== 9. Contact ===== -->
+                <section id="contact" class="rubrique">
+                    <h2>Contact</h2>
+                    <p>Pour une inscription, un essai gratuit ou toute question, écrivez-nous ou passez au bureau <strong>A210</strong> (bâtiment A, 2<sup>e</sup> étage de la Maison des Ligues).</p>
+                    <p><a class="bouton" href="mailto:ligue.badminton@m2l-lorraine.fr">ligue.badminton@m2l-lorraine.fr</a></p>
+                    <a class="retour" href="#rubriques">Retour aux rubriques</a>
+                </section>
+
+            </main>
+        </div>
+
+        <!-- ===== Pied de page ===== -->
+        <footer class="pied">
+            <div class="pied-interieur">
+                <div>
+                    <h2>Maison des Ligues de Lorraine</h2>
+                    <p>Des espaces et des services pour les ligues sportives régionales. Établissement du Conseil Régional de Lorraine, cogéré avec le CROSL.</p>
+                </div>
+                <div>
+                    <h2>Les pages des ligues</h2>
+                    <ul>
+                        <li><a href="volley.html">Volley &middot; A201</a></li>
+                        <li><a href="badminton.html">Badminton &middot; A210</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2>Contact</h2>
+                    <p><a href="mailto:ligue.badminton@m2l-lorraine.fr">ligue.badminton@m2l-lorraine.fr</a></p>
+                    <p>Bureau A210, bâtiment A</p>
+                </div>
+            </div>
+            <p class="pied-bas">Ligue de Badminton (ligue n°02) &middot; <a href="index.html">Accueil de la M2L</a></p>
+        </footer>
+
+    </body>
+</html>
