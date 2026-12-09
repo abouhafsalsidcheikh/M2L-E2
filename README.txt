@@ -1,21 +1,39 @@
 SITE DE LA MAISON DES LIGUES DE LORRAINE (M2L)
 ==============================================
 
-Projet PPE1 « WEB-M2L », BTS SIO 1re année, Limayrac.
+Projet PPE1 « WEB-M2L » 2026, BTS SIO 1re année, Limayrac - Groupe 1.
+Plot 2 : bâtiment A, 2e étage.
 
 Site statique en HTML5 et CSS3 pour la Maison des Ligues de Lorraine.
 Il comprend une page d'accueil qui présente la M2L et une page pour
-chaque ligue de notre plot : le 2e étage du bâtiment A.
+chaque ligue de notre plot.
 
 
-OUVRIR LE SITE
---------------
+FICHIER D'ENTRÉE DU SITE
+------------------------
 
-Le fichier d'entrée est index.html. On l'ouvre dans un navigateur, et
-toutes les autres pages sont accessibles depuis le menu.
+    index.html
+
+On l'ouvre dans un navigateur, et toutes les autres pages sont
+accessibles depuis le menu.
 
 Les polices (Barlow) sont chargées depuis Google Fonts. Sans connexion
 Internet, le site s'affiche quand même, avec Arial.
+
+
+QUI A FAIT QUOI
+---------------
+
+  Aymane EL MOUSSAOUI BAKKALI   Mise en page du site (css/main.css)
+                                et page d'accueil (index.html)
+
+  Abouhafs Alsidcheikh          Page de la Ligue de Volley (volley.html),
+                                logo du volley et schéma du terrain
+                                (images/)
+
+  Adam Chiboub                  Page de la Ligue de Badminton
+                                (badminton.html) et logo du badminton
+                                (images/logo-badminton.svg)
 
 
 LES PAGES
@@ -23,7 +41,7 @@ LES PAGES
 
   index.html       Accueil de la M2L
                    Mission, financement, services proposés, tableau des
-                   bureaux et des ligues, contact du directeur
+                   bureaux et des ligues, coordonnées du directeur
                    (M. Lucien Sapin).
 
   volley.html      Ligue de Volley - bureau A201, ligue n°10
@@ -51,8 +69,7 @@ M2L-E2/
 ├── index.html              page d'accueil (fichier d'entrée)
 ├── volley.html             page de la Ligue de Volley
 ├── badminton.html          page de la Ligue de Badminton
-├── README.txt              présentation du projet (ce fichier)
-├── qui_a_fait_quoi.txt     qui a fait quoi et fichier d'entrée (consignes de dépôt)
+├── README.txt              ce fichier : fichier d'entrée, qui a fait quoi
 ├── css/
 │   └── main.css            feuille de style unique, commune à tout le site
 └── images/
@@ -60,19 +77,6 @@ M2L-E2/
     ├── logo-volley.svg     logo de la Ligue de Volley
     ├── logo-badminton.svg  logo de la Ligue de Badminton
     └── terrain-volley.svg  schéma du terrain de volley
-
-
-QUI A FAIT QUOI
----------------
-
-  Aymane EL MOUSSAOUI BAKKALI   Mise en page du site (css/main.css)
-                                et page d'accueil (index.html)
-
-  Abouhafs Alsidcheikh          Page volley (volley.html), logo du
-                                volley et schéma du terrain
-
-  Adam Chiboub                  Page badminton (badminton.html) et
-                                logo du badminton
 
 
 RÈGLES DE CONSTRUCTION
@@ -103,7 +107,8 @@ Pour que toutes les pages se ressemblent :
 --------
 
 Ce site est un projet scolaire. Les entraîneurs, les horaires, les
-matchs et les adresses e-mail des ligues sont fictifs. L'adresse du
-lieu d'entraînement du volley est inventée ; le Gymnase Clémenceau
+matchs, l'adresse et le téléphone du directeur, ainsi que les adresses
+e-mail, sont fictifs. L'adresse du
+lieu d'entraînement du volley est inventée ; le Gymnase Clemenceau
 (page badminton) existe vraiment, mais les entraînements de la ligue
 qui y ont lieu sont inventés.
