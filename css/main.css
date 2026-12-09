@@ -13,7 +13,8 @@
         6. Contenus : frise, listes, cartes, étiquettes, figure, adresse
         7. Tableaux
         8. Pied de page
-        9. Adaptation aux petits écrans
+        9. Page d'accueil M2L : accès aux ligues, chiffres clés
+       10. Adaptation aux petits écrans
 */
 
 
@@ -38,18 +39,19 @@
     --largeur-max: 1000px;
 }
 
-/* Une couleur d'accent par page sport : il suffit de mettre la classe sur <body> */
-body.sport-volley {
+/* Une couleur d'accent par sport : la classe se met sur <body> (page du sport)
+   ou sur n'importe quel élément (ex. : les boutons d'accès de la page d'accueil) */
+.sport-volley {
     --accent: #0B5FA5;
     --accent-clair: #E3EEF8;
 }
 
-body.sport-escrime {
+.sport-escrime {
     --accent: #7A1F3D;
     --accent-clair: #F5E6EC;
 }
 
-body.sport-badminton {
+.sport-badminton {
     --accent: #1F7A4D;
     --accent-clair: #E4F3EB;
 }
@@ -525,7 +527,109 @@ img {
 }
 
 
-/* ========== 9. Adaptation aux petits écrans ========== */
+/* ========== 9. Page d'accueil M2L ========== */
+
+/* Sur l'accueil, le logo M2L est le logo principal : il passe à gauche du titre */
+.page-accueil .entete-contenu {
+    justify-content: flex-start;
+}
+
+.page-accueil .logo-m2l {
+    order: 0;
+}
+
+.page-accueil .logo-m2l img {
+    width: 134px;
+}
+
+/* Accès rapide aux pages des ligues du 2e étage */
+.acces-ligues {
+    margin: 24px 0;
+}
+
+.acces-ligues h2 {
+    margin: 0 0 12px;
+    font-size: 1.2rem;
+}
+
+.acces-ligues ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.acces-ligues a {
+    display: block;
+    padding: 16px 20px;
+    color: var(--blanc);
+    text-decoration: none;
+    background-color: var(--accent);   /* couleur du sport, donnée par sa classe */
+    border-bottom: 5px solid var(--jaune);
+    border-radius: var(--rayon);
+    box-shadow: var(--ombre);
+}
+
+.acces-ligues strong::after {
+    content: " \2192";          /* flèche vers la droite */
+}
+
+.acces-ligues strong {
+    font-size: 1.3rem;
+}
+
+.acces-ligues small {
+    display: block;
+    opacity: 0.85;
+}
+
+.acces-ligues a:hover,
+.acces-ligues a:focus {
+    color: var(--noir);
+    background-color: var(--jaune);
+}
+
+/* Chiffres clés (Mission) */
+.chiffres {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin: 16px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.chiffres li {
+    padding: 14px;
+    color: var(--gris-texte);
+    text-align: center;
+    background-color: var(--gris-fond);
+    border-top: 4px solid var(--jaune);
+    border-radius: var(--rayon);
+}
+
+.chiffres strong {
+    display: block;
+    color: var(--accent);
+    font-size: 2rem;
+    line-height: 1.1;
+}
+
+/* Ligues du 2e étage mises en évidence dans le tableau des bureaux */
+.tableau tbody tr.ligne-plot {
+    font-weight: 600;
+    background-color: #FFF4CC;
+}
+
+/* Espace entre une liste et le tableau qui la suit */
+.liste-puces + .tableau {
+    margin-top: 16px;
+}
+
+
+/* ========== 10. Adaptation aux petits écrans ========== */
 
 @media (max-width: 700px) {
 
