@@ -44,7 +44,8 @@ M2L-E2/
 
 | Participant | Travail |
 |---|---|
-| **Abouhafs Alsidcheikh** | Page d'accueil (`index.html`), page volley (`volley.html`), feuille de style commune (`css/main.css`), logo du volley et schéma du terrain |
+| **Aymane EL MOUSSAOUI BAKKALI** | Mise en page du site (`css/main.css`) et page d'accueil (`index.html`) |
+| **Abouhafs Alsidcheikh** | Page volley (`volley.html`), logo du volley et schéma du terrain |
 | **Adam Chiboub** | Page badminton (`badminton.html`) et logo du badminton |
 
 ## Règles de construction
