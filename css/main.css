@@ -58,11 +58,6 @@
     --accent-doux: #E8F1FA;
 }
 
-.sport-escrime {
-    --accent: #8A1C3F;
-    --accent-doux: #F7EAEF;
-}
-
 .sport-badminton {
     --accent: #1E7A4C;
     --accent-doux: #E7F4EC;
@@ -750,7 +745,7 @@ address {
 
 .acces-ligues ul {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 16px;
     margin: 0;
     padding: 0;
